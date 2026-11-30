@@ -1,0 +1,37 @@
+{
+  "fetchedAt": "2026-11-30T02:16:07.742Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1469pt] Audible removes download option for purchased audiobooks\n  https://news.ycombinator.com/item?id=50676723\n- [1138pt] Farewell\n  https://news.ycombinator.com/item?id=50676672\n- [1020pt] Silently degrading the model's capabilities is sabotage\n  https://news.ycombinator.com/item?id=50678901\n- [984pt] Does Task Framing Change How Claude Code Works? A Preliminary Study\n  https://news.ycombinator.com/item?id=50676390\n- [675pt] Why I can't sell you a €1 email inbox\n  https://news.ycombinator.com/item?id=50690685\n- [610pt] Moratorium\n  https://news.ycombinator.com/item?id=50674452\n- [608pt] Unkernel: Real Linux kernel, compiled to WebAssembly\n  https://news.ycombinator.com/item?id=50674218\n- [606pt] Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token\n  https://news.ycombinator.com/item?id=50686688\n- [589pt] Show HN: I made a tiny live replica of SFO\n  https://news.ycombinator.com/item?id=50681616\n- [568pt] Gmail \"Send as\" ends January 2027\n  https://news.ycombinator.com/item?id=50681509",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "5 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- India’s Astrobase raises $75M to build SpaceX-style reusable rockets\n  https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n- From smart contact lenses to smart bandages, tech is getting closer to the human body\n  https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/\n- Whatever you do with AI, don’t use it to secretly record your dates\n  https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/\n- Is the newsletter business slowing down?\n  https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/\n- Rocket, an Indian rival to Lovable and Replit, is shutting down\n  https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- PostMount — IMAP, POP3 & SMTP for Legacy Apps on Microsoft 365\n  https://www.producthunt.com/products/postmount\n- Yalqen Browser — An open-source Arc alternative built for developers\n  https://www.producthunt.com/products/yalqen-browser\n- Aide — Minimalist Activity Monitor for Mac\n  https://www.producthunt.com/products/aide-4\n- GLM-5.4 — Z.ai's first loop transformer, built for coding\n  https://www.producthunt.com/products/z-ai\n- Pulldog — All your PRs. In your pocket.\n  https://www.producthunt.com/products/pulldog\n- ContentIn for Agents — Schedule LinkedIn posts from Claude or ChatGPT, free\n  https://www.producthunt.com/products/contentin\n- T-Scriptor for iPhone & iPad — Free on-device lecture notes, Pencil sync & your own AI\n  https://www.producthunt.com/products/t-scriptor\n- DissNation — Archive of all diss tracks! And their hidden meaninngs...\n  https://www.producthunt.com/products/dissnation\n- AdsGroom — Launch Meta & Google Search Ads with AI\n  https://www.producthunt.com/products/adsgroom\n- Bobble.do — Every Mac deserves its own bobblehead\n  https://www.producthunt.com/products/bobble-do",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "sourceName": "GitHub Trending",
+      "title": "Weekly Trending",
+      "url": "https://github.com/trending?since=weekly",
+      "summary": "- backnotprop/plannotator：The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. ⭐1,370/week\n  https://github.com/backnotprop/plannotator\n- google-labs-code/stitch-skills：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. ⭐2,387/week\n  https://github.com/google-labs-code/stitch-skills\n- GoogleChrome/modern-web-guidance-src：Keep your coding agent up to date with the latest web best practices ⭐1,662/week\n  https://github.com/GoogleChrome/modern-web-guidance-src\n- n8n-io/nod：Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. ⭐2,065/week\n  https://github.com/n8n-io/nod\n- alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. ⭐1,958/week\n  https://github.com/alibaba/open-code-review\n- mvanhorn/last30days-skill：AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary ⭐4,898/week\n  https://github.com/mvanhorn/last30days-skill\n- ChromeDevTools/chrome-devtools-mcp：Chrome DevTools for coding agents ⭐1,061/week\n  https://github.com/ChromeDevTools/chrome-devtools-mcp\n- tradermonty/claude-trading-skills：Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. ⭐1,220/week\n  https://github.com/tradermonty/claude-trading-skills\n- ag-ui-protocol/ag-ui：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. ⭐1,035/week\n  https://github.com/ag-ui-protocol/ag-ui\n- meta/astryx：An open source design system that's fully customizable and agent ready ⭐1,803/week\n  https://github.com/meta/astryx",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-11-30"
+    }
+  ]
+}
