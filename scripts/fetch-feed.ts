@@ -19,7 +19,11 @@ const isRetriableGeminiError = (err: unknown): boolean => {
   return /"code":\s*(429|500|502|503|504)/.test(msg);
 };
 
-const generateContentWithRetry: typeof ai.models.generateContent = async (params) => {
+// Callers fall back to untranslated text on failure, so failures are collected here and surfaced
+// as a ⚠ entry instead of silently shipping English (credits ran out unnoticed for a month).
+const geminiFailures: string[] = [];
+
+const generateContentWithFallback: typeof ai.models.generateContent = async (params) => {
   const tryModel = async (modelParams: typeof params) => {
     const maxAttempts = 3;
     let lastErr: unknown;
@@ -45,6 +49,15 @@ const generateContentWithRetry: typeof ai.models.generateContent = async (params
     if (params.model === GEMINI_FALLBACK_MODEL || !isRetriableGeminiError(err)) throw err;
     console.warn(`Gemini ${params.model} exhausted, falling back to ${GEMINI_FALLBACK_MODEL}`);
     return tryModel({ ...params, model: GEMINI_FALLBACK_MODEL });
+  }
+};
+
+const generateContentWithRetry: typeof ai.models.generateContent = async (params) => {
+  try {
+    return await generateContentWithFallback(params);
+  } catch (err) {
+    geminiFailures.push(err instanceof Error ? err.message : String(err));
+    throw err;
   }
 };
 
@@ -882,7 +895,9 @@ const fetchSource = async (
   rss: { since: Date; seenUrls: Set<string> },
 ): Promise<Entry[]> => {
   if (githubReleaseNames.has(source.name)) {
-    return fetchGitHubReleaseDigest(source, since);
+    // Release entries filter on `updated`, so an edited release would otherwise reappear.
+    const entries = await fetchGitHubReleaseDigest(source, since);
+    return entries.filter((e) => !rss.seenUrls.has(e.url));
   }
   if (githubCommitNames.has(source.name)) {
     const entry = await fetchGitHubCommitDigest(source, since);
@@ -895,7 +910,9 @@ const fetchSource = async (
     return [await fetchProductHuntDigest(source)];
   }
   if (source.name === "Anthropic") {
-    return fetchAnthropic(source, since);
+    // publishedOn is date-only, so it needs the per-article window below.
+    const entries = await fetchAnthropic(source, rss.since);
+    return entries.filter((e) => !rss.seenUrls.has(e.url));
   }
   if (source.name === "GitHub Trending") {
     return [await fetchGitHubTrendingDigest(source)];
@@ -908,26 +925,33 @@ const fetchSource = async (
     const entry = await fetchRssDigest(source, since);
     return entry ? [entry] : [];
   }
-  // Per-article sources get a wider window (date-only pubDates such as "00:00:00 +0000" would
-  // otherwise miss the fixed 24h window depending on cron jitter) and are deduped by URL against
-  // recent batches.
+  // Per-article sources get a wide window (date-only pubDates such as "00:00:00 +0000" would
+  // otherwise miss a narrow window depending on cron jitter, and some blogs backdate posts) and
+  // are deduped by URL against recent batches.
   const entries = await fetchRss(source, rss.since);
   return entries.filter((e) => !rss.seenUrls.has(e.url));
 };
 
-const loadRecentUrls = async (excludeFile: string, days: number): Promise<Set<string>> => {
+const RECENT_WINDOW_DAYS = 7;
+
+// Today's file is excluded so a second run on the same JST date rebuilds it as a superset of the
+// first run instead of dropping what the first run found.
+const loadRecentBatches = async (excludeFile: string, cutoff: Date) => {
+  const cutoffName = `${formatDate.format(cutoff)}.json`;
   const files = (await readdir(FEED_DIR).catch(() => [] as string[]))
-    .filter((f) => f.endsWith(".json") && f !== excludeFile)
-    .sort()
-    .slice(-days);
-  const urls = new Set<string>();
+    .filter((f) => f.endsWith(".json") && f !== excludeFile && f >= cutoffName)
+    .sort();
+  const seenUrls = new Set<string>();
+  let lastFetchedAt: Date | null = null;
   for (const file of files) {
     const batch = JSON.parse(await readFile(`${FEED_DIR}/${file}`, "utf-8")) as {
+      fetchedAt: string;
       entries: Entry[];
     };
-    for (const e of batch.entries) urls.add(e.url);
+    for (const e of batch.entries) seenUrls.add(e.url);
+    lastFetchedAt = new Date(batch.fetchedAt);
   }
-  return urls;
+  return { seenUrls, lastFetchedAt };
 };
 
 const weeklyOnlyNames = new Set(["GitHub Trending"]);
@@ -938,12 +962,13 @@ const isJstMonday = (date: Date) =>
 
 const main = async () => {
   const now = new Date();
-  const since = new Date(now.getTime() - 24 * 60 * 60 * 1000);
   const filename = formatDate.format(now);
-  const rss = {
-    since: new Date(now.getTime() - 48 * 60 * 60 * 1000),
-    seenUrls: await loadRecentUrls(`${filename}.json`, 3),
-  };
+  const windowStart = new Date(now.getTime() - RECENT_WINDOW_DAYS * 24 * 60 * 60 * 1000);
+  const recent = await loadRecentBatches(`${filename}.json`, windowStart);
+  // Digest sources pick up where the previous batch left off, so delayed or skipped cron runs
+  // don't leave gaps.
+  const since = recent.lastFetchedAt ?? new Date(now.getTime() - 24 * 60 * 60 * 1000);
+  const rss = { since: windowStart, seenUrls: recent.seenUrls };
 
   const activeSources = isJstMonday(now)
     ? sources
@@ -986,6 +1011,17 @@ const main = async () => {
         console.error(`  Summarize failed: ${entry.title.slice(0, 40)}`, err);
       }
     }
+  }
+
+  if (geminiFailures.length > 0) {
+    entries.push({
+      sourceName: "Gemini",
+      title: "⚠ Gemini の翻訳・要約に失敗しました",
+      url: "https://aistudio.google.com/",
+      summary: `${geminiFailures.length}件失敗: ${geminiFailures.at(-1)!.slice(0, 300)}`,
+      ogImage: null,
+      publishedAt: formatDate.format(now),
+    });
   }
 
   const batch = {
