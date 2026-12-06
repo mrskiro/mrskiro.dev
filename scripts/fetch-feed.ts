@@ -12,7 +12,9 @@ const FEED_DIR = "contents/feed";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-const GEMINI_FALLBACK_MODEL = "gemini-2.5-flash-lite";
+// Flash-Lite thinks at "minimal" by default, so no thinkingConfig is passed.
+const GEMINI_MODEL = "gemini-3.5-flash-lite";
+const GEMINI_FALLBACK_MODEL = "gemini-3.1-flash-lite";
 
 const isRetriableGeminiError = (err: unknown): boolean => {
   const msg = err instanceof Error ? err.message : String(err);
@@ -223,8 +225,7 @@ const translateTitles = async (titles: string[]): Promise<string[]> => {
   try {
     const numbered = titles.map((t, i) => `${i + 1}. ${t}`).join("\n");
     const res = await generateContentWithRetry({
-      model: "gemini-2.5-flash",
-      config: { thinkingConfig: { thinkingBudget: 0 } },
+      model: GEMINI_MODEL,
       contents: `${TRANSLATE_TITLES_PROMPT}\n\n${numbered}`,
     });
     const lines = (res.text ?? "").trim().split("\n");
@@ -238,8 +239,7 @@ const translateTitles = async (titles: string[]): Promise<string[]> => {
 
 const summarizeJa = async (text: string): Promise<string> => {
   const res = await generateContentWithRetry({
-    model: "gemini-2.5-flash",
-    config: { thinkingConfig: { thinkingBudget: 0 } },
+    model: GEMINI_MODEL,
     contents: `${SUMMARIZE_PROMPT}\n\n入力: ${text}\n出力:`,
   });
   return res.text?.trim() ?? "";
@@ -327,9 +327,8 @@ const fetchHNDigest = async (source: Source): Promise<Entry> => {
   let parsed: { title: string; commentSummary: string | null }[];
   try {
     const geminiRes = await generateContentWithRetry({
-      model: "gemini-2.5-flash",
+      model: GEMINI_MODEL,
       config: {
-        thinkingConfig: { thinkingBudget: 0 },
         responseMimeType: "application/json",
         responseSchema: {
           type: Type.ARRAY,
@@ -461,9 +460,8 @@ const fetchGitHubReleaseDigest = async (source: Source, since: Date): Promise<En
     let parsed: { tag: string; text: string }[];
     try {
       const geminiRes = await generateContentWithRetry({
-        model: "gemini-2.5-flash",
+        model: GEMINI_MODEL,
         config: {
-          thinkingConfig: { thinkingBudget: 0 },
           responseMimeType: "application/json",
           responseSchema: {
             type: Type.ARRAY,
@@ -740,8 +738,7 @@ const fetchGitHubTrendingDigest = async (source: Source): Promise<Entry> => {
   let jaDescriptions: string[];
   try {
     const geminiRes = await generateContentWithRetry({
-      model: "gemini-2.5-flash",
-      config: { thinkingConfig: { thinkingBudget: 0 } },
+      model: GEMINI_MODEL,
       contents: `${GITHUB_TRENDING_PROMPT}\n\n${numbered}`,
     });
     const jaLines = (geminiRes.text ?? "").trim().split("\n");
@@ -827,8 +824,7 @@ const fetchGitHubCommitDigest = async (source: Source, since: Date): Promise<Ent
     let text: string;
     try {
       const geminiRes = await generateContentWithRetry({
-        model: "gemini-2.5-flash",
-        config: { thinkingConfig: { thinkingBudget: 0 } },
+        model: GEMINI_MODEL,
         contents: `${COMMIT_SUMMARIZE_PROMPT}\n\nコミットメッセージ: ${commit.commit.message.split("\n")[0]}\n\n${patchSummary}`,
       });
       text = geminiRes.text?.trim() || commit.commit.message.split("\n")[0]!;
