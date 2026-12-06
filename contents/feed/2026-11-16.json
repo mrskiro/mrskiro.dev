@@ -5,7 +5,7 @@
       "sourceName": "OpenAI",
       "title": "A step toward defining the Standard Model on a lattice",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
+      "summary": "GPT-6 Astraを活用して、標準模型の非摂動論的な格子定義に関する詳細な証明を導き出した研究。",
       "publishedAt": "2026-11-16",
       "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/1RdsG8XilINGFZUscLvAnj/b3bfb7912b44166e8075581574a7b777/toward-defining-the-standard-model-social.png?w=1600&h=900&fit=fill"
     },
@@ -13,7 +13,7 @@
       "sourceName": "OpenAI",
       "title": "Our new blog for science",
       "url": "https://openai.com/index/our-new-blog-for-science",
-      "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+      "summary": "OpenAIが、科学研究におけるAI活用に関する最新の知見や実践的な手法をブログで公開。",
       "publishedAt": "2026-11-16",
       "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/ZyKta7ePADbiaWqX3EARs/81a2a593e66096fb001987910330e24e/our-new-blog-for-science-social.png?w=1600&h=900&fit=fill"
     },
@@ -21,7 +21,7 @@
       "sourceName": "Hacker News",
       "title": "Best Stories",
       "url": "https://news.ycombinator.com/best",
-      "summary": "- [1638pt] SpaceX catches the Starship to end Flight 15\n  https://news.ycombinator.com/item?id=50500963\n- [1098pt] Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs\n  https://news.ycombinator.com/item?id=50493251\n- [1060pt] All AI-generated code should be Open Source\n  https://news.ycombinator.com/item?id=50507303\n- [973pt] Lovable apps expose passport details and more than 200K private messages\n  https://news.ycombinator.com/item?id=50499017\n- [595pt] Tech companies are trying to shift the concept of privacy again\n  https://news.ycombinator.com/item?id=50496602\n- [561pt] KDE: The documentary [video]\n  https://news.ycombinator.com/item?id=50496976\n- [500pt] Monkey Island: all 13 versions side by side\n  https://news.ycombinator.com/item?id=50493904\n- [486pt] Court denies motion to dismiss DRAM price fixing case\n  https://news.ycombinator.com/item?id=50502988\n- [450pt] Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business\n  https://news.ycombinator.com/item?id=50506180\n- [442pt] Nvidia deliberately kept GPU prices high through circular financing deals\n  https://news.ycombinator.com/item?id=50501631",
+      "summary": "- [1638pt] SpaceX、フライト15でStarshipのキャッチに成功\n  https://news.ycombinator.com/item?id=50500963\n- [1098pt] Nvidia、AIスタートアップへの出資でGPUを購入させ、意図的に供給不足を演出した疑い\n  https://news.ycombinator.com/item?id=50493251\n- [1060pt] AIが生成したコードはすべてオープンソース化されるべきだ\n  https://news.ycombinator.com/item?id=50507303\n- [973pt] 「Lovable」製アプリからパスポート情報や20万件超のプライベートメッセージが流出\n  https://news.ycombinator.com/item?id=50499017\n- [595pt] テック企業が再び「プライバシー」の概念を書き換えようとしている\n  https://news.ycombinator.com/item?id=50496602\n- [561pt] KDE：ドキュメンタリー映画 [動画]\n  https://news.ycombinator.com/item?id=50496976\n- [500pt] 『Monkey Island』全13バージョンの比較\n  https://news.ycombinator.com/item?id=50493904\n- [486pt] 裁判所、DRAM価格カルテル訴訟の棄却申し立てを却下\n  https://news.ycombinator.com/item?id=50502988\n- [450pt] ラトニック氏、自身の家族企業と重複する半導体規制の緩和を推進\n  https://news.ycombinator.com/item?id=50506180\n- [442pt] Nvidia、循環取引を通じてGPUの高価格を意図的に維持か\n  https://news.ycombinator.com/item?id=50501631",
       "ogImage": "https://news.ycombinator.com/y18.svg",
       "publishedAt": "2026-11-16"
     },
@@ -29,7 +29,7 @@
       "sourceName": "TechCrunch",
       "title": "4 Articles",
       "url": "https://techcrunch.com/",
-      "summary": "- Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market\n  https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/\n- Is bad news for Jensen Huang also bad news for the AI industry?\n  https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/\n- SNL gathers all the tech tycoons for a lesson in dating and spycraft\n  https://techcrunch.com/2026/11/15/snl-gathers-all-the-tech-tycoons-for-a-lesson-in-dating-and-spycraft/\n- Flaming Hydra’s new Kickstarter campaign rethinks e-book ownership and digital lending\n  https://techcrunch.com/2026/11/15/flaming-hydras-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/",
+      "summary": "- インドの半導体スタートアップBharat Semi、世界AIセンサー市場を見据え2,400万ドルのシード資金を調達\n  https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/\n- Jensen Huangにとっての悪材料は、AI業界にとっても悪材料なのか？\n  https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry/\n- SNL、テック界の大物たちを集めてデートとスパイ術のレッスンを開講\n  https://techcrunch.com/2026/11/15/snl-gathers-all-the-tech-tycoons-for-a-lesson-in-dating-and-spycraft/\n- Flaming Hydraの新たなKickstarterキャンペーン、電子書籍の所有権とデジタル貸出のあり方を再定義\n  https://techcrunch.com/2026/11/15/flaming-hydras-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/",
       "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
       "publishedAt": "2026-11-16"
     },
@@ -37,7 +37,7 @@
       "sourceName": "Product Hunt",
       "title": "Trending",
       "url": "https://www.producthunt.com",
-      "summary": "- Frevana Multiplayer — AI that grows your business alongside your team\n  https://www.producthunt.com/products/frevana-2\n- Canvas by AgentGrid.io — Agentic Design Canvas - A visual way to collaborate with AI\n  https://www.producthunt.com/products/agentgrid-io\n- Emayler — Custom email on your domain, minus the headache\n  https://www.producthunt.com/products/emayler\n- Tulvo — Smart & adaptive workspace to manage all your work\n  https://www.producthunt.com/products/tulvo\n- Privacyboard — Privacy compliance on autopilot\n  https://www.producthunt.com/products/privacyboard\n- Talyn — Run Claude Code and Codex in parallel cloud sandboxes\n  https://www.producthunt.com/products/talyn\n- Spiik — AI note taker for meetings & lectures. No bot on your calls.\n  https://www.producthunt.com/products/spiik\n- TwoBucket — Beginner-friendly mobile detailing software for bookings\n  https://www.producthunt.com/products/twobucket\n- collecto.rs — Catalog any collection, from Pokémon to pitcher plants\n  https://www.producthunt.com/products/collecto-rs\n- Pixel Office — Run a team of AI agents from a pixel-art office\n  https://www.producthunt.com/products/pixel-office-3",
+      "summary": "- Frevana Multiplayer：チームと一緒にビジネスを成長させるAI\n  https://www.producthunt.com/products/frevana-2\n- Canvas by AgentGrid.io：AIと視覚的に協業できるエージェント型デザインキャンバス\n  https://www.producthunt.com/products/agentgrid-io\n- Emayler：面倒な設定なしで、独自ドメインのメールを作成\n  https://www.producthunt.com/products/emayler\n- Tulvo：すべての業務を効率化する、スマートで柔軟なワークスペース\n  https://www.producthunt.com/products/tulvo\n- Privacyboard：プライバシーコンプライアンスを自動化\n  https://www.producthunt.com/products/privacyboard\n- Talyn：クラウドのサンドボックスでClaude CodeとCodexを並列実行\n  https://www.producthunt.com/products/talyn\n- Spiik：会議や講義向けのAIノートテイカー（通話へのボット参加なし）\n  https://www.producthunt.com/products/spiik\n- TwoBucket：予約管理ができる、初心者向けの出張洗車・ディティーリング用ソフト\n  https://www.producthunt.com/products/twobucket\n- collecto.rs：ポケモンカードからウツボカズラまで、あらゆるコレクションをカタログ化\n  https://www.producthunt.com/products/collecto-rs\n- Pixel Office：ドット絵のオフィスでAIエージェントチームを稼働させよう\n  https://www.producthunt.com/products/pixel-office-3",
       "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
       "publishedAt": "2026-11-16"
     },
@@ -45,7 +45,7 @@
       "sourceName": "Y Combinator",
       "title": "3 New Launches",
       "url": "https://www.ycombinator.com/companies",
-      "summary": "- Contour — AI-native permitting and compliance for America’s buildout\n  https://contourholdings.ai/\n- Central Blue — The power grid for space: we build power-beaming satellites.\n  https://www.centralblue.ai/\n- Asterline — Quantitative trading of prediction markets\n  https://asterlinetrading.com",
+      "summary": "- Contour — アメリカのインフラ建設に向けたAIネイティブな許認可・コンプライアンス支援\n  https://contourholdings.ai/\n- Central Blue — 宇宙用送電網：宇宙空間で電力照射衛星を開発\n  https://www.centralblue.ai/\n- Asterline — 予測市場におけるクオンツ取引\n  https://asterlinetrading.com",
       "ogImage": "https://www.ycombinator.com/favicon.ico",
       "publishedAt": "2026-11-16"
     },
