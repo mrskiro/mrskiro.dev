@@ -1,0 +1,61 @@
+{
+  "fetchedAt": "2026-12-07T02:07:53.237Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1237pt] あなたの注意力を引くには10万ドルかかる | マーケティング費用の効果やスタートアップの宣伝手法について議論されている。\n  https://news.ycombinator.com/item?id=50772169\n- [1221pt] 暗号技術の最近の進展に関するAnthropicとOpenAIの共同声明 | 情報の秘匿性や暗号解読のリスク、研究への影響について議論が交わされている。\n  https://news.ycombinator.com/item?id=50775641\n- [867pt] Google Play Integrityが代替OSをブロック | カスタムROMのセキュリティリスクやGoogleの対応に対する不満の声が多い。\n  https://news.ycombinator.com/item?id=50770970\n- [785pt] オープンソースモデルを数学者の信頼できる研究助手にする | LLMがLeanを活用して数学の未解決問題を解く仕組みや性能について議論されている。\n  https://news.ycombinator.com/item?id=50784883\n- [743pt] LLMのUIの悪癖とその回避方法 | 著者本人の登場や、AI生成UIの画一化、テキストだけの記事形式への賛否がある。\n  https://news.ycombinator.com/item?id=50783703\n- [710pt] カリフォルニア州、企業に人間によるサポートの提供を義務付けへ | 悪質な自動応答への不満や、優秀なチャットボットを評価する声があがっている。\n  https://news.ycombinator.com/item?id=50771319\n- [626pt] OpenSSH：デフォルトで生成される鍵の種類を「ECDSA NISTP384」に変更 | ビットコインへの影響やCurve448の採用、事前のバックアップの重要性が話題。\n  https://news.ycombinator.com/item?id=50772977\n- [569pt] エージェントの記憶に関する「苦い教訓」 | 複雑なメモリ設計の難しさや、情報を安易に捨てないことの重要性が語られている。\n  https://news.ycombinator.com/item?id=50779419\n- [526pt] ローカルLLMは現在すでに十分実用的なレベルにある | VRAMの増設コストや、プライバシー重視の観点からローカルモデルを評価する声。\n  https://news.ycombinator.com/item?id=50783316\n- [508pt] 産業用UIのためのモダンな標準規格「OpenBridge」 | 視認性や色彩に対する批判に対し、船舶特有の暗い環境への配慮であると擁護する声がある。\n  https://news.ycombinator.com/item?id=50778049",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "4 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- 評価額1億ドルの達成から1年、バイブコーディングのスタートアップAnythingがAIアプリビルダーを終了\n  https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/\n- SNLがジェンスン・フアンの上院公聴会における「超党派の猛攻」をコントで風刺\n  https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/\n- トッド・ブランシュ司法長官、Nvidiaに犯罪行為はないとの見解を示す\n  https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/\n- PangramのCEO、自社のAI検出器が「完璧である」と見せかけるべきではないと主張\n  https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- the kluc — MacとWindowsで使える、DJ向けのキー・BPM・ラウドネス分析オフラインツール\n  https://www.producthunt.com/products/the-kluc\n- HideTheRest — Macの画面の不要な部分を隠す、ぼかす、黒塗りできるアプリ\n  https://www.producthunt.com/products/hidetherest\n- Taonest — 好きな趣味を通じて日常の瞬間をシェアしよう\n  https://www.producthunt.com/products/taonest\n- Spyfolio — 48時間ごとのメール通知で追う、SaaS競合分析ツール\n  https://www.producthunt.com/products/spyfolio\n- Where Did I Go? Travel Recap — 写真が知っている、あなたが訪れたすべての国\n  https://www.producthunt.com/products/where-did-i-go-travel-recap\n- musicrank — すべてのストリーミングチャートをひとつに集約\n  https://www.producthunt.com/products/musicrank\n- Spelly — 発音のどこが間違っているのか、どう直せばいいのかが一目でわかるアプリ\n  https://www.producthunt.com/products/spelly-ai\n- Mira — 次々とプロダクトをリリースし続ける開発者のためのAIエージェント・ワークスペース\n  https://www.producthunt.com/products/mirasim\n- TixSight — チケットの価値と売り時がわかるサービス\n  https://www.producthunt.com/products/tixsight\n- HeyDock — 作業内容に合わせて変化するMacのDockアプリ\n  https://www.producthunt.com/products/heydock",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina HTTP 401 for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "summary": "AIエンジニアリングの現状と課題を、制約理論やシステム思考の枠組みを用いて分析したエッセイ。",
+      "publishedAt": "2026-12-07",
+      "ogImage": null
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "summary": "alphaXivチームが、今年のエージェントや推論、オープンモデルなどの注目AI論文を振り返るポッドキャスト。",
+      "publishedAt": "2026-12-06",
+      "ogImage": null
+    },
+    {
+      "sourceName": "GitHub Trending",
+      "title": "Weekly Trending",
+      "url": "https://github.com/trending?since=weekly",
+      "summary": "",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-07"
+    }
+  ]
+}
