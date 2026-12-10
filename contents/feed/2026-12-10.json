@@ -1,0 +1,101 @@
+{
+  "fetchedAt": "2026-12-10T09:04:06.680Z",
+  "entries": [
+    {
+      "sourceName": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "OpenAIやMoonshotが、暴力関連の危害を防ぐためにチャット内の警告や一時的なアカウント停止機能で安全性対策を強化。",
+      "publishedAt": "2026-12-10",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "マツダとOpenAIが、自動車のデザインやシミュレーションにAIエージェントを導入するための協業を開始。",
+      "publishedAt": "2026-12-10",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "ChatGPTやCodexのクエリ処理に伴うエネルギー、水、排出量の推計値に関する調査結果の公開。",
+      "publishedAt": "2026-12-09",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "Claude Code",
+      "title": "v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "summary": "- [Added] customHeadersHelperを追加しました。短命なトークンを必要とするゲートウェイ向けに、モデルリクエストへHTTPヘッダーを追加するコマンド用の設定です。\n- [Fixed] 管理設定またはユーザー設定のトップレベルに \"defaultMode\": \"default\" がある場合、セッションがautoモードで開始されてしまう不具合を修正し、manualモードで開始するようにしました。\n- [Fixed] DISABLE_TELEMETRYまたはDO_NOT_TRACKが設定されている場合や、VS Codeでエディターのテレメトリーが無効な場合に、claude.aiアカウントのプラグインとスキルが同期されない不具合を修正しました。\n- [Fixed] 複数のセッションでリモートMCPサーバーを同時に使用した後に、再度サインインを求められる不具合や、サーバーの質問に対する回答が失われることがある不具合を修正しました。\n- [Fixed] 会話から画像が脱落することがある不具合を修正しました。\n- [Fixed] 多数の大きな画像が含まれる会話でのコンパクションの失敗や、多くの大きなファイルを読み込む一部のターンが \"Autocompact is thrashing\" で終了する不具合を修正しました。\n- [Fixed] スケジュールされたタスクが複数のセッションで同時に実行されたり、再起動されたバックグラウンドセッションで実行されないことがある不具合を修正しました。\n- [Fixed] バックグラウンドセッションが再起動後に最初のプロンプトやツール呼び出しを繰り返してしまうことがある不具合を修正しました。\n- [Fixed] macOS上のバックグラウンドセッションで、Macからログアウトした後にサインインとネットワークアクセスが失われる不具合を修正しました。次回claude agentsを開いた際に再起動します。\n- [Fixed] Sonnet 5.5やHaiku 5.5などのモデルでauto modeが一部のアクションを拒否する不具合を修正しました。課金対象の安全チェックに関する通知は、回答を待つようになります。\n- [Fixed] デスクトップアプリやIDEでプランを承認した後、「常に許可 (Always allow)」ルールが再び求められる不具合を修正しました。\n- [Fixed] claude -pで再開したセッションで過去のメッセージが欠落することがある不具合や、変更されていないファイルの編集を拒否する不具合を修正しました。\n- [Fixed] /compactなどのビルトインコマンドが失敗した際に、claude -pがエラーの代わりに空行を出力する不具合を修正しました。\n- [Fixed] /modelと/fastが、実際にはファストモードが有効ではないにもかかわらず有効であると表示することがある不具合を修正しました。\n- [Fixed] デスクトップアプリ、VS Code、claude -pにおいて、Claudeが1ターンの間に大きなファイルを何度も編集した際、メモリが1GB以上増加する不具合を修正しました。\n- [Fixed] デスクトップアプリでメッセージをリワインドまたは編集した後、Claudeがワークツリーの外で動作してしまう不具合を修正しました。\n- [Fixed] macOS上のデスクトップアプリで、Claudeのpkillコマンドが他のセッションを終了させてしまうことがある不具合を修正しました。\n- [Fixed] npmやgitが応答しない場合に、claude doctor、claude update、/status、およびプラグインのインストールが最大10分間ハングアップする不具合を修正しました。\n- [Fixed] 非常に大きなdiffを展開したり、数千のMCPサーバーを持つ別のエージェントの設定をインポートしたり、FileChangedフックが監視する数千のファイルを変更したりした際のフリーズを修正しました。\n- [Fixed] セッションをバックグラウンドに移動した後、完了したサブエージェントがメッセージを受け取れない不具合を修正しました。\n- [Fixed] アップデート後、エージェントビューが新しいセッション向けの/model、/effort、/fastの選択を忘れてしまう不具合を修正しました。\n- [Fixed] Xcode、Swift、Android Gradleの失敗したテストランの出力が別のコマンドにパイプされた際に、失敗としてマークされない不具合を修正しました。\n- [Fixed] Claude Codeが別のプログラムによるsettings.jsonの編集を取り消してしまったり、警告する前に誤って入力された権限ルールを削除してしまう不具合を修正しました。\n- [Fixed] サーバー設定に有効なものが何もない場合、cleanupPeriodDaysを除くMDMおよびmanaged-settings.jsonのルールが無視される不具合を修正しました。これにより起動を停止できるようになります (sandbox.failIfUnavailable)。\n- [Fixed] macOSの管理設定プロファイル内の設定がSettingsキーの下にある場合に無視される不具合を修正しました。そこのcleanupPeriodDaysで古い会話が削除されるようになります。\n- [Fixed] 2.1.340以降、資格情報ファイルが独自のトークンサービスの名前を指定している場合にVertexのリクエストが拒否される不具合を修正しました。依然として拒否される場合は、環境変数でCLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTSを設定してください。\n- [Fixed] AWSプロファイルがロールを引き受ける際、プロキシを必要とするネットワーク上のデスクトップアプリでBedrockのリクエストが失敗する不具合を修正しました。\n- [Fixed] claude --teleportがセッションリンクを受け付けない不具合や、必要のない場合に/teleportが再度サインインを求める不具合を修正しました。\n- [Fixed] クラウドセッションにおいて、/code-reviewがリポジトリのREVIEW.mdに従わない不具合を修正しました。\n- [Fixed] クラウドセッションでメッセージが未回答のままになったり、Stopが無視されたり、リワインドによって削除されたメッセージが復活することがある不具合を修正しました。\n- [Fixed] Chrome上のClaudeが別のセッションのブラウザに切り替わったり、接続が応答しなくなった際にブラウザが接続されていないと表示される不具合を修正しました。\n- [Fixed] claude attachが強制終了されたときにターミナルが使用不能のままになり、他のプログラムが終了した後にキーボードが動かなくなる不具合を修正しました。Enterキーを押すことで復帰します。\n- [Fixed] 素早く入力したりディクテーションを行ったりした際に、「down」や「escape」といった単語がメニューや質問でキーとして動作してしまう不具合を修正しました。\n- [Fixed] フルスクリーンモードで選択したテキストがコピーされないことがある不具合や、最下部にスクロールした後に新しい出力に追従しない不具合を修正しました。\n- [Fixed] 非常に長いリストの項目の欠落、リスト内のテーブルがプレーンテキストとして表示される現象、およびヒンディー語やベンガル語などのテキストがウィンドウの右端で切れる不具合を修正しました。\n- [Fixed] リモートコントロール: 1つの拒否されたリクエストの後に接続が終了する不具合や、「すべてのタスクを停止 (Stop all tasks)」を押した後にClaudeが勝手に再起動する不具合を修正しました。\n- [Fixed] リモートコントロール: 再接続後にセッションタイトルが変更され、新しい名前がVS CodeやClaudeアプリに届かない不具合を修正しました。\n- [Fixed] リモートコントロール: セーフガードによって会話が別のモデルに切り替わった際、スマートフォンやWebに通知されない不具合を修正しました。\n- [Fixed] Windows: アプリを終了した後もClaudeが実行するコマンドが継続し、リワインドした後もバックグラウンドコマンドが継続する不具合を修正しました。\n- [Fixed] Windows: VS Codeで信頼したフォルダについてターミナルで再度確認される不具合、およびその逆の現象を修正しました。\n- [Improved] コンパクション速度の向上: /compact、自動コンパクション、および/rewindが、ドラフトを挟まずに直接サマリーを書き込むようになりました。\n- [Improved] プラグインの読み込み速度を改善しました。特にWindows環境において、多数のプラグインがある場合の速度が向上しています。\n- [Improved] エージェントビューの改善: ウィンドウが開いている間、完了したエージェントは1時間ではなく最大4時間まで待機状態を維持するようになりました。\n- [Improved] プラン承認の改善: 「はい (Yes)」が選択されている状態で入力を開始すると、入力した内容がフィードバックとしてClaudeに送信されます。\n- [Improved] LinuxおよびWSLの改善: サンドボックスが起動できない場合に、Claude Codeがその理由を表示するようになりました。\n- [Improved] クラウドセッションの改善: ネットワーク設定によってサイトがブロックされたことをClaudeが認識できるようになり、他のサイトを試行しにくくなりました。\n- [Improved] 管理設定の改善: 組織に対してauto modeを無効にすると、実行中のセッションが次にauto modeに入った後すぐに適用されるようになりました。\n- [Changed] サンドボックス化されたコマンドが、デフォルトで保存済みのSSHやクラウドなどのログイン情報を読み取らないように変更しました。sandbox.filesystem.allowReadで個別に許可するか、sandbox.credentials.presetに \"none\" を設定してすべて許可できます。\n- [Changed] Claude Desktop管理者向け: ログイン情報の隠蔽はDesktopでは一時停止されます。ただし、テレメトリーが無効な場合や、Claude Code独自のSettingsによってサンドボックスが有効になるサードパーティプロバイダーを除きます。\n- [Changed] Claude Desktop管理者向け: アクセスを維持するには、管理設定で sandbox.credentials.preset を \"none\" に設定してください。parentSettingsBehavior: \"merge\" がない場合、そこに設定を行うとサンドボックスが無効になります。\n- [Changed] デモモード (IS_DEMO) およびバックグラウンドセッションにおいて、フォルダの信頼を確認するように変更しました。スキップするには、~/.claude.json の projects[\"<path>\"].hasTrustDialogAccepted に true を設定してください（Windowsパスでは / を使用）。\n- [Changed] サブモジュールなど、信頼していない別のリポジトリのワークツリーを使用する前に確認を求めるようにClaudeを変更しました。\n- [Changed] claude -pが、別のアカウントやAPIキーのセッションを継続する前に停止するように変更しました（順次展開）。--allow-account-switch または CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 を指定することで継続できます。\n- [Changed] auto modeが、ユーザーから別のプログラムの停止を求められない限り、自分が起動したプログラムのみを停止するようにClaudeに指示するよう変更しました。\n- [Changed] 組織によって制限されているclaude.aiコネクタについて、独自の設定を持たないツールは使用するたびに確認を求めるように変更しました。\n- [Changed] MCPサインインがローカルポートを選択する方法を変更しました。プロバイダーが1つのポートのみを受け入れる場合は、--callback-portで指定してください。\n- [Changed] 「You should know」プラグインがノートを表示する頻度を減らしました。\n- [Changed] ダイアログ内のキーヒント（enter to confirmなど）を小文字に変更しました。古いテキストを探すスクリプトは更新してください。\n- [Changed] ゲートウェイ: Claude Desktopが削除したデスクトップ設定が使用されている場合、ゲートウェイが起動しなくなる代わりに警告を出して起動するように変更しました。\n- [Changed] Windows: PreToolUseフックによってバックスラッシュが二重化されたほとんどのBashコマンドの実行を拒否するように変更しました。このようなフックは2.1.340以降不要であり、rmが間違ったファイルを削除する原因になるため削除してください。\n- [Changed] Windows: ショートカット (.lnk) やシステムファイルの書き込み、移動、削除を行う前に確認を求めるようにBashコマンドを変更しました。\n- [Added] セルフホストランナー: --health-host 127.0.0.1、オーケストレーター上の /readyz ページ、および拒否されたモデルリクエストやセッション解放方法に関するメトリクスを追加しました。\n- [Added] セルフホストランナー: 実行できないフックや読み込めないホスト設定に対する起動時の警告を追加しました。\n- [Fixed] セルフホストランナー: AnthropicのAPIがランナーに待機を求めた場合、ツールリストが非常に長い場合、および失敗した/残存するgit fetchの後にセッションの起動が失敗する不具合を修正しました。\n- [Fixed] セルフホストランナー: ランナーのオープンファイル数が枯渇した際にすべてのセッションが終了してしまう不具合や、ランナーに内部エラーが発生した後もセッションが実行され続ける不具合を修正しました。\n- [Fixed] セルフホストランナー: サーバーやプロキシがセッションを拒否した際にセッションのワークツリーが削除されてしまう不具合や、セッションが別の会話を拾ってしまう不具合を修正しました。\n- [Fixed] セルフホストランナー: ポストセッションフックが起動したプログラムが実行中の場合にランナーが終了しない不具合や、フックが無制限に出力を行った場合に制限時間やシャットダウンが無視される不具合を修正しました。\n- [Changed] セルフホストランナー: セッションを開始するgitコマンドを変更しました。gitラッパーは、symbolic-ref、for-each-ref、version、refs/worktree/へのfetchなどの新しいコマンドを許可する必要があります。\n- [Changed] セルフホストランナー: 非常に長いツールリストを持つセッションの起動方法を変更しました。ラッパー・スクリプトは --session-args-file、--sdk-url、CLAUDE_CONFIG_DIR を渡し、このバージョン以降を使用する必要があります。\n- [Fixed] [VSCode] ウィンドウの再読み込み後にセッションが再開されたとき、またはClaudeタブが別のウィンドウに移動したときに、メッセージボックス内のテキストが失われる不具合を修正しました。\n- [Fixed] [VSCode] 開いているフォルダがWindowsネットワーク共有のトップにある場合に、チャットやセッション履歴が見つからなくなる不具合を修正しました。\n- [Fixed] [VSCode] AWSのサインインに1分以上かかる場合にAmazon Bedrockでチャットが開始されない不具合を修正しました。待機中はそのリンクとコードが表示されます。\n- [Fixed] [VSCode] 50,000文字を超えるペーストされたテキストが拒否される不具合を修正しました。約150 KBまで添付できるようになります。\n- [Fixed] [VSCode] 他の拡張機能やページ翻訳ツールによってチャットのテキストが変更された際の「何かがうまくいきませんでした (Something went wrong)」エラーを修正しました。\n- [Fixed] [VSCode] effortスライダーをMaxまで上げた後、新しいセッションがExtra high effortで開始されてしまう不具合を修正しました。\n- [Fixed] [VSCode] @terminalメンションが別のターミナルの出力を送信したり、何も送信しない不具合を修正しました。\n- [Fixed] [VSCode] Claude Codeを開くリンクがプロンプトを切り捨てたり破損させたりする不具合を修正しました。\n- [Fixed] [VSCode] ターミナル内のClaudeが、クリックするまでどのファイルが開いているか認識しない不具合を修正しました。\n- [Fixed] [VSCode] セッション履歴からアイドル状態のチャットをアーカイブした後もClaudeが実行され続ける不具合を修正しました。\n- [Improved] [VSCode] 長いチャットの速度と、多数のセッションがあるセッション履歴の速度を改善しました。\n- [Changed] [VSCode] 権限プロンプトや質問が表示されてもキーボードがメッセージボックスに維持されるよう変更され、表示中も入力を続けられるようになりました。\n- [Changed] [VSCode] ホームフォルダを含め、信頼したフォルダでのみチャットが開始するように変更しました。\n- [Added] [Claude Code on the web] クラウドセッションの再起動後にサブエージェントが自動的に再開する機能を追加しました。引き続き権限プロンプトに応答できます。\n- [Fixed] [Claude Code on the web] セッションを起動できずに定期的なスケジュールタスクがスキップされることがある不具合や、サブエージェントがまだ作業中であるにもかかわらず完了と表示される不具合を修正しました。\n- [Fixed] [Claude Code on the web] /goalで目標を設定した後に作業中インジケーターとStopボタンが消えてしまう不具合を修正しました。\n- [Improved] [Claude Code on the web] セルフホスト環境でセッションを起動できないときのエラーメッセージを改善しました。リポジトリの準備ができなかったことや、ブランチ/タグが見つからなかったことを表示できるようになります。\n- [Added] [Remote Control] claude.ai/codeのセッションのChangesペインに「Compare against」を追加し、プッシュされたコミットを別のGitHubブランチと比較できるようにしました。\n- [Improved] [Remote Control] claude.ai/codeでの新しいセッションの開始場所の選択を改善しました。最初にコンピュータを選択し、次にそのフォルダの1つを選択します。\n- [Added] [Claude Tag] 管理者設定にgithub.comリポジトリ用の読み取り専用レベルを追加し、Slackからリポジトリを読み取れる一方でプッシュやコメントはできないようにしました。\n- [Fixed] [Code Review] URLパス内のIDなど、山括弧内のプレースホルダー名がGitHub上のレビューコメントから抜け落ちることがある不具合を修正しました。",
+      "ogImage": "https://avatars.githubusercontent.com/u/76263028?s=200&v=4",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1536pt] Tell HN: 10年前にHNへ助けを求めた話 | ジュニアの採用やメンタルヘルスの問題に共感の声が集まる\n  https://news.ycombinator.com/item?id=50805617\n- [1295pt] Nano Banana 3 | 画像生成の性能比較や結び目のテスト結果について議論\n  https://news.ycombinator.com/item?id=50810966\n- [1120pt] Ask HN: バーンアウトしてしまいました | バーンアウトの原因や乗り越えた経験について共感と助言\n  https://news.ycombinator.com/item?id=50808749\n- [1091pt] ドナルド・クヌースの講演「Claudeとプログラミングの芸術」について | AI時代におけるプログラミングの未来や巨匠の姿勢に注目\n  https://news.ycombinator.com/item?id=50809071\n- [1056pt] EUが「チャットコントロール」を密かに導入しようとしている | 監視社会化への強い懸念と反対運動への継続を呼びかける声\n  https://news.ycombinator.com/item?id=50810882\n- [1045pt] インターネットには新しい鍵が必要だ。NSAに選ばせるな | 暗号規格の安全性や過去の工作の歴史について議論\n  https://news.ycombinator.com/item?id=50826306\n- [935pt] 訴訟資料から判明：ダリオ・アモデイがLibGenからの500万冊のトーレントを承認していた | 著作権のあり方やLLMの学習データに関する議論\n  https://news.ycombinator.com/item?id=50826766\n- [799pt] HashiCorpのCIシステムに関するセキュリティアップデート | 相次ぐセキュリティインシデントへの懸念と対策の相談\n  https://news.ycombinator.com/item?id=50807594\n- [792pt] なぜ私たちはAI企業の幹部を真面目に受け取っているのか？ | 規制キャプチャやAI企業に対する不信感について議論\n  https://news.ycombinator.com/item?id=50822944\n- [760pt] Anneal：Lean 4を使ったRustプログラムの形式検証 | 開発者からのコメントや他の検証フレームワークとの比較\n  https://news.ycombinator.com/item?id=50818064",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "17 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- Carl Peiが語る、NothingがAIウェアラブル市場の「挑戦者」であり続ける理由\n  https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/\n- Nvidia、自社ビジネスの懸念点について相次ぎ警告を発表\n  https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/\n- 元Xのプロダクト責任者、信頼インフラを手がけるスタートアップ「Foil」を創業\n  https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/\n- AI創薬のValkai、SequoiaやIndex、a16zからの出資で評価額が15億ドルに到達\n  https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/\n- Nvidia、ジェンスン・フアンCEOの報酬を1ドルに減額\n  https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/\n- World Mechanics、ロボットを動かすAIの内部を解明するため3,000万ドルを調達して始動\n  https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/\n- ホーレー上院議員、共和党初となるデータセンターのモラトリアム法案を提出\n  https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/\n- AIのジェボンズのパラドックス、勢いに陰りか\n  https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/\n- AI検索のExa、評価額70億ドルで5億ドルを調達——7ヶ月で価値が3倍に\n  https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/\n- Claudeの新機能「Explore」ページ、同僚が作成したアーティファクトの検索が可能に\n  https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/\n- GoogleがAIエージェント「mini」を発表、同時期にMetaの「Muse」もMessengerに登場\n  https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\n- ChatGPT、米国で再びAppleの無料iPhoneアプリダウンロード数1位に\n  https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\n- FigをAmazonに売却した創業者、企業向け「バイブコーディング」で4,100万ドルを調達\n  https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/\n- 富裕層の外国人の米国製クレジットカード利用を支援するKarta、シリーズBで5,000万ドルを調達\n  https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/\n- 著名投資家チャマス・パリハピティヤ、アリゾナが次のAIデータセンターの拠点になると予測\n  https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/\n- AgentPhone、AIエージェントに専用電話番号を付与するため450万ドルを調達\n  https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/\n- Google、仕事効率化を支援するDotsやMuseなどのキュートなアシスタント「Gemini mini」を発表\n  https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Dicta：カスタムアクションの音声トリガーを備えたローカル音声入力ツール\n  https://www.producthunt.com/products/dicta-2\n- Gemini Minis：プライバシーとチームワークを重視したエージェントモデル\n  https://www.producthunt.com/products/g-suite-2\n- Paranormal Activity Monitor：Mac上でエージェントが動かしっぱなしにしたプロセスを強制終了\n  https://www.producthunt.com/products/paranormal-activity-monitor\n- baton：Claudeのサブスクが切れてもコーディングを継続\n  https://www.producthunt.com/products/baton-10\n- MiniMax Code：トークン効率を追求したコーディング支援環境とデスクトップエージェント\n  https://www.producthunt.com/products/minimax\n- Crew Chief：タスクごとに最適なモデルを選定する、マネージャーとしての Claude Code\n  https://www.producthunt.com/products/crew-chief-2\n- Bond：あなたの業務をサポートするAIマネージャー\n  https://www.producthunt.com/products/bond-12\n- AI Race 2026：激動だった2026年のAI競争を振り返り、2027年の勝者を予測する\n  https://www.producthunt.com/products/arena-5\n- Ink：事実と意味はそのままに、文章からAI特有の不自然な表現を除去\n  https://www.producthunt.com/products/ink-9\n- Sky by SKYLARK：ラグジュアリーホテル向けのAI旅行コンシェルジュ\n  https://www.producthunt.com/products/sky-by-skylark",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Valkai：ライフサイエンスチーム向けAI駆動型ワークスペース「Valkai」\n  https://www.valkai.com/",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "9 Articles",
+      "url": "https://thebridge.jp/category/news-and-column/",
+      "summary": "- AIエージェント向けの検索エンジンを開発するExa、シリーズDで5億ドルを調達\n  https://thebridge.jp/2026/12/exa-series-d\n- AIとの対話で自社の業務システムをつくれるHercules、シリーズAで4,100万ドルを調達\n  https://thebridge.jp/2026/12/hercules-series-a\n- Google、業務向けGeminiエージェントを世界で提供拡大、Workspaceに組み込み専門エージェント「minis」も\n  https://thebridge.jp/2026/12/google-gemini-agent-minis\n- Rivian、Uberで2028年に走らせる無人ライドシェア車「D2」を公開、監視付きで目的地まで走る機能も提供へ\n  https://thebridge.jp/2026/12/rivian-autonomy-ai-day-d2\n- Claude、公開の望遠鏡データから5時間足らずで準惑星の候補を発見\n  https://thebridge.jp/2026/12/claude-dwarf-planet-candidate\n- 海外富裕層に米国のクレジットカードとAIコンシェルジュを提供するKarta、シリーズBで5,000万ドルを調達\n  https://thebridge.jp/2026/12/karta-series-b\n- 男性向け「Noah」と女性向け「Zoey」のOrdinary Folk、シリーズBで11億円を調達\n  https://thebridge.jp/2026/12/ordinary-folk-series-b\n- UPIクレジットカードや預金をアプリで提供するインドのslice Small Finance Bank、総額1億ドルを調達\n  https://thebridge.jp/2026/12/slice-small-finance-bank-100m\n- 業務にAIエージェントを組み込むBrain Co.、シリーズBで1.5億ドルを調達\n  https://thebridge.jp/2026/12/brain-co-series-b",
+      "ogImage": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/02/bridge-site-icon-2026.png?fit=192%2C192&ssl=1",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "summary": "Googleの画像編集モデル「Nano Banana 3」やオープンウェイトの「Ideogram 4.6 Dev」の公開、およびAnthropicのポリシー変更による暗号解析関連の機能制限などに関するテック系ニュース。",
+      "publishedAt": "2026-12-10",
+      "ogImage": "https://latent.space/og/card/post/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/acf12919275dd7968be5a40eb3c46efcc26aec51336aa87cf56b74b67f480cb0.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "summary": "Google DeepMindが画像のレイヤー分解や編集に特化した「Nano Banana 3」を発表したほか、LLMの推論時のKVキャッシュをSSDにオフロードしてコストを削減する技術などが話題に。",
+      "publishedAt": "2026-12-09",
+      "ogImage": "https://latent.space/og/card/post/ainews-nano-banana-3-editability-is-all-you-need/56aefd10acad8d7000efe071b86c7544fca5bb1fdec24850ebcfd81f470cb3b7.png"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "2 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- GitHub CopilotアプリでWord、Excel、PowerPointのファイル操作が可能に\n  https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/\n- GitHub Copilotのコードレビューに重要度フィルター機能が追加\n  https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-10"
+    }
+  ]
+}
