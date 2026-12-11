@@ -1,0 +1,109 @@
+{
+  "fetchedAt": "2026-12-11T10:39:56.113Z",
+  "entries": [
+    {
+      "sourceName": "OpenAI",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAIが、サンフランシスコの住宅建設プロジェクトを支援するため最大1億ドルの融資を行う。",
+      "publishedAt": "2026-12-11",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "OpenAIが、人権活動家向けにAIの安全な利用方法やセキュリティ対策のリソースを公開。",
+      "publishedAt": "2026-12-10",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "OpenAIがオーストラリアのユーザー向けに、アカウント管理やサービス提供で利用する個人情報の取り扱い方針を説明。",
+      "publishedAt": "2026-12-10",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/2ZvnganSbDqeRLZ86SMUZU/897adb4c64135c37304a5999b96f77aa/au-privacy-information-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "summary": "OpenAI等がCryo-EMの解析タスクでAIの性能を評価するベンチマークを構築し、最新モデルが専門家並みの成果を達成。",
+      "publishedAt": "2026-12-10",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "Claude Code",
+      "title": "v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "summary": "- [Added] /workflowsで失敗または停止したワークフローを再開する機能を追加\n- [Added] フルスクリーンモードでドラッグせずにShift+クリックでテキスト選択する機能を追加\n- [Added] fast modeが利用クレジットから消費される旨の通知を追加\n- [Added] 暗号解読と判定されたメッセージ向けに自動モデル切替機能を追加\n- [Added] /loginにWorkforce IdentityおよびMicrosoft Entra IDのサインインを追加\n- [Added] managed settingsにpermissions.webFetchAllowRulesSkipAskを追加\n- [Added] managed settingとしてsandbox.allowManagedExcludedCommandsOnlyを追加\n- [Added] ツール、パーミッション、Stopフックが受け取るデータにmodelとcontext_window.context_window_sizeを追加\n- [Added] OpenTelemetryにcanonical_model、コスト、コンテキストウィンドウサイズ、プラグイン未ロードイベントを追加\n- [Added] BedrockとVertexでリージョン設定がモデルに合致しない場合の警告を追加\n- [Fixed] Node.js 18および20でのnpm installに関する問題を修正\n- [Fixed] MCPツールが大きすぎる場合に「Prompt is too long」のまま固定される問題を修正\n- [Fixed] MCPサーバーの設定修正後最大15分間スキップされる問題やタイムアウトを修正\n- [Fixed] macOSおよびLinuxでローカルMCPサーバー停止時に無関係なプロセスが終了することがある問題を修正\n- [Fixed] プラグインの名前変更後や不正なmarketplace.jsonによるアンインストール・ロード失敗を修正\n- [Fixed] Claude Code未経験の環境で公式プラグインのclaude plugin installが失敗する問題を修正\n- [Fixed] BitbucketのSSH移行に伴うプラグインマーケットプレイスの失敗を修正\n- [Fixed] Bedrock、Vertex、Foundryでの/modelコマンドの問題を修正\n- [Fixed] Enterpriseメンバーにおける/modelのデフォルトモデル表示・実行の問題を修正\n- [Fixed] ANTHROPIC_BASE_URL配下で再開した会話のモデルID切り替わりによる失敗を修正\n- [Fixed] Claudeの編集が拒否された後のrewindによるファイル変更の上書きを修正\n- [Fixed] APIが拒否した画像やドキュメントが通知なしに会話から削除される問題を修正\n- [Fixed] バックグラウンドフックのサイレント失敗を修正し、終了コード2のメッセージを取得可能に\n- [Fixed] /cd後のプロジェクト設定フックにおける$CLAUDE_PROJECT_DIRの誤りとCLAUDE.md未読込を修正\n- [Fixed] 〜/.claude/rules内での読込不可リンクによるルール無視問題を修正\n- [Fixed] ワークツリーセッションとサブエージェントが通常のBashコマンドを拒否する問題を修正\n- [Fixed] git statusが遅いリポジトリで並列サブエージェントのBashコマンドが長時間待機する問題を修正\n- [Fixed] スケジュールされたタスク内のサブエージェントがタスク全体を取得してしまう問題を修正\n- [Fixed] サブエージェントのワークツリーがロックされたままになるか誤って削除される問題を修正\n- [Fixed] rewind、リトライ、編集後にClaudeが既に終了した背景エージェントを待ち続ける問題を修正\n- [Fixed] 「Send now」でバックグラウンドに移動したコマンドをStopやEscで終了できない問題を修正\n- [Fixed] claude agents内で入力された/stopが新規セッションを開始してしまう問題を修正\n- [Fixed] 長時間のバックグラウンドセッションが再起動後の初回ターンで停止する問題を修正\n- [Fixed] ブランチやコミットがチェックアウトされていない場合に/code-reviewが毎回許可を求める問題を修正\n- [Fixed] 既存のスキルフォルダ内でWriteやEditした直後に「Unknown skill」エラーが発生する問題を修正\n- [Fixed] auto modeが通常の作業を誤ってブロックする問題を修正\n- [Fixed] auto-memory無効化後もClaudeがオープンな会話でメモリ保存を続ける問題を修正\n- [Fixed] ~/.claude/projectsなどがシンボリックリンクの場合にclaude purgeがデータを残す問題を修正\n- [Fixed] 非常に大きなファイルを編集するセッションで各プロンプト時のメモリ使用量が高騰する問題を修正\n- [Fixed] ウィンドウが小さい場合に選択肢や設定名が隠れる問題を修正\n- [Fixed] フルスクリーンモードで選択中にスクロールするとコピーテキストが重複・順序乱れする問題を修正\n- [Fixed] ホームフォルダでClaude Code開始時にmacOSが不要なフォルダアクセスを求める問題を修正\n- [Fixed] Linuxのサンドボックスコマンドが書込不可かつ読込不可のフォルダ内で起動しない問題を修正\n- [Fixed] CLAUDE_CODE_SUBPROCESS_ENV_SCRUBによりLinuxでBashが~/.profileを読み込まない問題を修正\n- [Fixed] 有効な/voiceモードが未知のモードとして拒否される問題を修正\n- [Fixed] modelPicker設定のopusplan行が/modelに表示されない問題を修正\n- [Fixed] OpenTelemetryのアクティブ時間にコンピュータのスリープ時間が含まれる問題を修正\n- [Fixed] クラウドおよびリモートコントロールセッションでのプロンプト待機やモデル切替無視の問題を修正\n- [Fixed] リモートコントロール: 時計が進んでいる環境でのリクエスト拒否後のセッション終了やログへの画面コード出力を修正\n- [Fixed] リモートコントロール: ターミナルやVS Codeが閉じている間に名前を変更しても古い名前が維持される問題を修正\n- [Fixed] Windows: 日中韓のコマンド出力の文字化けやPowerShellでのダウンロード・zipの遅延を修正\n- [Fixed] Windows: スリープ復帰時にサブエージェントやワークフローが失敗する問題を修正\n- [Improved] 起動の改善: プロンプトが最大2秒早く表示されるように改良\n- [Improved] スクリーンリーダーモードの改善: 選択状態の読み上げやCtrl+Cによるテキストフィールドクリアに対応\n- [Improved] スクリーンリーダーモードの改善: 上下キーでの/および@サジェスト移動やEnterによるコマンド実行に対応\n- [Improved] 自動セッションタイトルの改善: 作業の目的に合わせた名称を設定するように改良\n- [Improved] ANTHROPIC_BASE_URLプロキシ配下のコスト改善: サブエージェントのステータス行のトークン消費を大幅削減\n- [Changed] プランモードの変更: ExploreおよびPlanエージェントの使用判断をClaudeに委ね、明確でない場合にのみ提案するように変更\n- [Changed] 質問後の動作変更: 同一応答内で予定されていた他のアクションを実行せず、回答をもとにClaudeが再判断するように変更\n- [Changed] オートメモリの変更: 「コミット後に常にプッシュする」等の記憶させた指示に対し、都度確認せず実行できるように変更\n- [Changed] /release-notesを/changelogに変更し、新機能の表示と検索を可能に（旧コマンドも利用可能）\n- [Changed] claude loginおよびlogoutをセッション開始ではなくclaude authへ誘導するように変更\n- [Changed] オートモードの変更: スキル等のフックによる承認を無視し、設定・プラグイン内のフックのみ承認可能に変更\n- [Changed] オートモードの変更: サンドボックス化されたBashコマンドも通常と同様にチェックするように変更\n- [Changed] BedrockおよびVertexでの/modelの変更: 固定された古いバージョンもリスト表示するように変更\n- [Changed] macOS管理設定プロファイルの変更: Settings配下のcleanupPeriodDays等を無視するように変更\n- [Changed] macOSでのコンピュータ使用の変更: 新しいプロンプト入力時に直近24時間に許可したアプリを再度利用可能に\n- [Changed] サンドボックスの変更: PATHから@anthropic-ai/sandbox-runtimeを探索するように変更\n- [Changed] 破壊的変更: 無効な値を持つ管理用サンドボックス設定を無視せず、制限や起動停止を行うように変更\n- [Changed] Workforce Identity管理者向け変更: 更新前に/gateway-sign-in/callbackで終わるリダイレクトアドレスの登録を必須化\n- [Changed] Claude Desktop管理者向け変更: allowedWorkspaceFoldersによるサンドボックス有効時にSSH等のログイン情報を読込可能に\n- [Changed] Windows: claude purgeの変更により、ネットワーク共有等の環境でデータを残してステータス1で終了するように変更\n- [Added] セルフホストランナー: セッション開始の各ステップの時間やPreToolUseフック未チェックのツール呼び出しに関するログとメトリクスを追加\n- [Added] セルフホストランナー: 起動試行の中止時や無効な--exec-pathを指定した場合の警告を追加\n- [Fixed] セルフホストランナー: --push-outcome-on-releaseを使用するセッションで、プッシュ遅延後にコミットが失われる問題を修正\n- [Fixed] セルフホストランナー: 処理できない出力でのランナー終了や一時フォルダなしセッションの問題を修正\n- [Changed] セルフホストランナー: ディスクを保持したままでの--push-outcome-on-releaseによる再開セッションの動作を変更（新ディスク推奨）\n- [Changed] セルフホストランナー（破壊的変更）: gitに渡す引数の変更。独自のgitスクリプトを使用している場合セッション等に影響の可能性\n- [Changed] セルフホストランナー（破壊的変更）: macOS/Linuxでの--base-dir編集権限の変更\n- [Changed] セルフホストランナー（破壊的変更）: --hooks-dir指定時のフォルダの応答停止やエラーに対するタイムアウト（60秒）を追加\n- [Changed] セルフホストランナー（破壊的変更）: ラッパーのシステムプロンプト追加動作の仕様変更\n- [Changed] セルフホストランナー（破壊的変更）: TLS検査プロキシ配下の Anthropic管理gitにおけるGIT_SSL_CAINFO設定の必須化\n- [Changed] セルフホストランナー: --push-outcome-on-releaseでのプッシュ待機時間を最大15分に延長し、停止に110秒以上を推奨\n- [Changed] セルフホストランナー: オンデマンドランナーの常時登録再試行と/healthzの応答仕様を変更\n- [Changed] セルフホストランナー: ホストのsettings.jsonにあるバックグラウンドフックがプロジェクト設定と重複して実行されないよう変更\n- [Changed] セルフホストランナー: アラート用ログ文言の追加（account workload drained、RefreshToken call等）\n- [Added] [VSCode] 最近のターミナルコマンドの出力や開いているタブをClaudeが確認できるツールを追加\n- [Fixed] [VSCode] パーミッションプロンプト下でのメッセージ入力後にEnterを2回押すとリクエストが承認される問題を修正\n- [Fixed] [VSCode] ウィンドウを開くたびにセッションリストがMCPサーバー起動やフック実行を行う問題を修正\n- [Fixed] [VSCode] Claudeが大容量ファイルの一部を読込時にウィンドウがフリーズする問題を修正\n- [Fixed] [VSCode] Claudeパネルでの/model入力が新規チャットのモデルとして保存されない問題を修正\n- [Fixed] [VSCode] Bedrock等のモデルピッカーでアカウント使用不可モデルのままになる問題を修正\n- [Fixed] [VSCode] パーミッションプロンプトの自動閉鎖時にチャットがキーボード入力を奪う問題を修正\n- [Fixed] [VSCode] 別組織へのサインイン中の企業組織へのサインイン拒否や「Reopen sign-in page」のリンク切れを修正\n- [Improved] [VSCode] Claudeの応答中のCPU使用率と、長時間のコンパaktセッションのオープン速度を改善\n- [Improved] [VSCode] 小さなチャットパネル内のパーミッションプロンプトの表示（NoやSubmitが画面外になりにくいよう改良）\n- [Added] [Claude Code on the web] 実行中のサブエージェントパネルにメッセージボックスを追加\n- [Added] [Claude Code on the web] 失敗済みランナーでキューに入ったセッションの「Retry on any runner」オプションを追加\n- [Fixed] [Claude Code on the web] クラウドセッションでのリポジトリ追加時にサイドパネルに即時反映されるよう修正\n- [Improved] [Claude Code on the web] /autocompactの設定サイズが将来のクラウドセッションでも保存されるよう改善\n- [Improved] [Claude Code on the web] スケジュールタスク等の起動時の一時的な問題に対する自動リトライを導入\n- [Improved] [Claude Code on the web] リポジトリにアクセスできない場合のカード表示とGitHubアクセス確認リンクの改善\n- [Improved] [Claude Code on the web] GitHubのメール未認証時のエラーメッセージに設定画面へのリンクを追加\n- [Added] [Remote Control] claude.ai/codeのモデルメニューにFast modeの切り替えスイッチを追加\n- [Changed] [Claude Tag] Slack上のClaude Tagをベータ版からTeamおよびEnterpriseプランで一般提供に変更",
+      "ogImage": "https://avatars.githubusercontent.com/u/76263028?s=200&v=4",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [3024pt] GitHub Sponsorsで寄付額と同額の手数料が誤徴収される不具合が発生 | GitHub側の計算ミスに対する批判と混乱の声が大きい\n  https://news.ycombinator.com/item?id=50837118\n- [1284pt] インターネットには新しい鍵が必要、NSAにピッキングさせるな | 暗号規格の安全性や、政府による監視・介入への懸念が続く\n  https://news.ycombinator.com/item?id=50826306\n- [1154pt] Cloudflareがベルギーで1.1.1.1の提供を強制停止 | 欧州の対応への批判や著作権侵害対策への懸念が中心\n  https://news.ycombinator.com/item?id=50836021\n- [1134pt] 訴訟書類によると、Dario AmodeiがLibGenから500万冊をtorrent | 著作権のあり方や、Anthropic CEOの過去の行動についての議論\n  https://news.ycombinator.com/item?id=50826766\n- [940pt] デンマークの新しいSNS「Theta」、2日間で8万6千ユーザーを突破 | Facebook代替の必要性と、持続可能なマネタイズへの懐疑的意見\n  https://news.ycombinator.com/item?id=50836606\n- [843pt] なぜ私たちはAIの経営者たちを真面目に受け止めているのか？ | 規制キャプチャへの懸念やAI企業への不信感が多数を占める\n  https://news.ycombinator.com/item?id=50822944\n- [754pt] エヴァンゲリオン風のUI | NERVアプリの話題や実装のしやすさについてのポジティブな反応\n  https://news.ycombinator.com/item?id=50842081\n- [735pt] オークランドの教室に空気清浄機を設置後、子供たちの欠席率が低下 | 空気清浄の効果を称賛しつつ、学校の対策不足を嘆く声\n  https://news.ycombinator.com/item?id=50828982\n- [724pt] Qwen-SVG | SVG生成モデルの性能や実用性についての期待と議論\n  https://news.ycombinator.com/item?id=50837516\n- [666pt] 最悪のレンタカー体験談 | 大手レンタカー会社のずさんな対応やトラブル体験の共有\n  https://news.ycombinator.com/item?id=50843242",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "12 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- AIエージェント「Instinct」、WhatsAppの削除に先立ち独自アプリを展開\n  https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/\n- Nvidiaの株価、黄仁勲（Jensen Huang）効果による上昇分をすべて吐き出す\n  https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/\n- StrictlyVC、Googleplexへ：2月4日にAstro Teller氏とGideon Yu氏が登壇\n  https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/\n- Runlayer、Iconiqやサティア・ナデラ、ムスタファ・スレイマンから9,000万ドルを調達\n  https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/\n- Nvidia製チップの不正流出を防ぐ、ジェンスン・フアンの計画\n  https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/\n- Googleエンジニア、「無謀なAI開発のスピード」に抗議して辞任\n  https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n- AIを活用するフィンテックのRogo、大型資金調達から8か月で企業価値37億5,000万ドルに到達\n  https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/\n- ChromeのGemini、保存したAIスキルを自動適用可能に\n  https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/\n- 「Instinct」、RCS対応のGoogleメッセージにAIエージェントを導入\n  https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\n- 「Muse」、AdobeやHubSpotなど各種ビジネスプラットフォームと連携\n  https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/\n- AIメールアプリ「Sunflower」、受信トレイをより穏やかな空間に\n  https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/\n- Nvidiaのコスト削減を受け、NscaleのAnthropic向けデータセンター計画が一時停止\n  https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Upstage、「Solar Mini 4.5」を発表：コーディングと文書処理に特化したコンパクトAI\n  https://www.producthunt.com/products/solar-mini-4-5-by-upstage\n- 「Tacit Headphones」：声に出さず口パクした言葉をAIプロンプトに変えるヘッドホン\n  https://www.producthunt.com/products/tacit-headphones\n- 「Lumo Code」：ターミナルで使えるプライバシー重視のAIコーディングツール\n  https://www.producthunt.com/products/proton-2\n- 「SKYWALL」：デジタルデトックスを管理し、必要な時だけ制限を解除できるアプリ\n  https://www.producthunt.com/products/skywall-2\n- 「Qwen-SVG」：コードを介して視覚・言語・音声を統合生成するモデル\n  https://www.producthunt.com/products/qwen4-max-preview\n- 「Texthyper」：ハイライトを中心に据えたオープンソースのあと読みアプリ\n  https://www.producthunt.com/products/texthyper\n- 「Upcycle」：普通のBluetoothフィットネスバイクをスマートトレーナーに改造\n  https://www.producthunt.com/products/upcycle\n- Plivoの「Koyal TTS」：14言語以上に対応した音声エージェント向けネイティブTTS\n  https://www.producthunt.com/products/plivo\n- 「Vibe Kids」：5〜12歳児向けのAIプログラミング体験＆ゲーム制作ツール「Vibe Coding」\n  https://www.producthunt.com/products/vibe-kids\n- 「Pane」：自分のデータを抽象アート化するMac向けライブ壁紙\n  https://www.producthunt.com/products/pane-3",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "sourceName": "Anthropic",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "summary": "AIの暴走リスクと自動化された研究開発に関するリスクレポートのアップデートを公開。",
+      "ogImage": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+      "publishedAt": "2026-12-10"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "11 Articles",
+      "url": "https://thebridge.jp/category/news-and-column/",
+      "summary": "- 仕事を先回りして進めるAIエージェント「Claude Duet」、研究プレビューを終え150か国超で提供\n  https://thebridge.jp/2026/12/claude-duet-general-availability\n- 為替リスク管理とステーブルコイン決済のトレーダム、シリーズA+で総額5億円を調達\n  https://thebridge.jp/2026/12/tradom-series-a-plus\n- パーソナルドクターのウェルネス、シリーズBで約8.5億円を調達\n  https://thebridge.jp/2026/12/wellness-series-b\n- 営業電話の受付突破をAIが担う「AIテレアポ」のディグロス、シリーズAで3億円を調達\n  https://thebridge.jp/2026/12/dgloss-series-a\n- カプセルトイ「gacha²」を海外に広げるtamateco、シードラウンドで7,000万円を調達\n  https://thebridge.jp/2026/12/tamateco-seed\n- インターステラテクノロジズ、商工中金と30億円の融資契約——ZERO初号機の打上げ後に金利引き下げ\n  https://thebridge.jp/2026/12/interstellar-shokochukin-loan\n- パナソニック、CVCを通じて産業用ヒューマノイド開発の米Noble Machinesに出資\n  https://thebridge.jp/2026/12/panasonic-noble-machines\n- 既存の5G・Wi-Fi網を空間センサーに変えるZaiNar、シリーズA2で1.9億ドルを調達\n  https://thebridge.jp/2026/12/zainar-series-a2\n- 複数メーカーのドローンを1つの部隊として動かすAuterion、シリーズCで1.5億ドルを調達\n  https://thebridge.jp/2026/12/auterion-series-c\n- 企業の基幹システムの改修をAIで速めるConduct、シリーズBで1億ドルを調達\n  https://thebridge.jp/2026/12/conduct-100m\n- 企業のAIエージェントを統制する基盤のRunlayer、シリーズBで9,000万ドルを調達\n  https://thebridge.jp/2026/12/runlayer-series-b",
+      "ogImage": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/02/bridge-site-icon-2026.png?fit=192%2C192&ssl=1",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "summary": "LovableのCTOが、マルチエージェント開発の裏側やViteのRust製書き換えといった技術的挑戦について語るポッドキャスト番組の紹介。",
+      "publishedAt": "2026-12-11",
+      "ogImage": "https://latent.space/og/card/post/lovable/c2d86f53a41b83e268ed7f6bd56fec95aee0200c46138a7826cbb45eda2a515c.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "summary": "AIエージェントのツール呼び出しを安全に検証するガードレールモデル（Gemini、Jev、Clef）の性能やコストを比較・検証した調査記事。",
+      "publishedAt": "2026-12-10",
+      "ogImage": "https://latent.space/og/card/post/decision-models-security/1bf85d05df8f3eea1894aa2aaf07fd80d2dcfe7fdbd27ea01c3564541999763c.png"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "6 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- Issueのステータスとリポジトリボードのプレビュー機能が改善\n  https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/\n- GitHub Copilotでのプログラマティックなツール呼び出しが可能に\n  https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/\n- Issueアーティファクトが一般提供（GA）を開始\n  https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/\n- npmパッケージへの組織アクセスの確認と削除が可能に\n  https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/\n- GitHub Desktop 4.0：Copilot支援機能とアカウントごとのコミットに対応\n  https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/\n- GitHub Copilotでの画像生成機能が一般提供（GA）を開始\n  https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-11"
+    }
+  ]
+}
