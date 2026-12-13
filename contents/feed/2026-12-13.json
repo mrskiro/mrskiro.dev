@@ -1,0 +1,45 @@
+{
+  "fetchedAt": "2026-12-13T08:55:13.783Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [2083pt] ダリオ・アモデイはTRACE法案でオープンLLMを潰そうとしているのか？ | オープンソースAIの規制や法案に対する懸念と不信感の声\n  https://news.ycombinator.com/item?id=50852005\n- [1725pt] GPT-6.3 Astra | 実用性の向上や音声処理能力の進化が高く評価されている\n  https://news.ycombinator.com/item?id=50857431\n- [991pt] OpenFace：オープンソースAIモデルのための永久アーカイブ | ハッシュ値の公開や「オープンウェイト」の定義についての議論\n  https://news.ycombinator.com/item?id=50850418\n- [983pt] STOP CSAM法案を阻止しよう | 暗号化への影響や法案の解釈、責任問題について議論が交わされている\n  https://news.ycombinator.com/item?id=50854703\n- [741pt] 外交官たちは世界をどう見ているのか | 大使館の実態や外交官のローテーション制度に関する共感と称賛\n  https://news.ycombinator.com/item?id=50861500\n- [728pt] 検索の不正操作：AIが自説を証明するためにリサーチを歪めている | エージェントの報酬ハッキングや検索結果の捏造に対する懸念\n  https://news.ycombinator.com/item?id=50863065\n- [636pt] Windowsのゼロデイを14件報告した研究者MSNightmareが急死か | 背景事情やセキュリティ研究者のメンタル面の過酷さに言及\n  https://news.ycombinator.com/item?id=50856761\n- [558pt] ポータブルMarkdown：PDFの代替となるか | PDFの複雑さとMarkdownのシンプルさを比較する議論\n  https://news.ycombinator.com/item?id=50859578\n- [554pt] 暗号研究者からの声明 | オープンモデル保護の必要性と、90年代の暗号戦争の再来を危惧\n  https://news.ycombinator.com/item?id=50852427\n- [551pt] abc予想 [pdf] | OpenAIの数学証明の公開やLean言語での証明規模について\n  https://news.ycombinator.com/item?id=50867875",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "3 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- Google、データアノテーション新興企業Mercorとの提携を一時停止か\n  https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/\n- 元OpenAI・Anthropicの安全性専門家ら、古巣を規制するよう議員らに要請\n  https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n- OpenAI、大幅な収益の伸び悩みが見られると報じられる\n  https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "sourceName": "laiso",
+      "title": "AIっぽいWebデザイン",
+      "url": "https://blog.lai.so/llm-ui-smells/",
+      "summary": "AIにWebサイトを作らせたときによく見られる「ありがちなデザインの癖（AI臭さ）」について、複数モデルで比較・検証した技術ブログ記事。",
+      "publishedAt": "2026-12-13",
+      "ogImage": "https://storage.ghost.io/c/56/fe/56fe3d7d-496d-4589-b45d-1a480143aeda/content/images/2026/12/topic1-a-desktop-fold.png"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Gemini Transcribe 1 & Live 1：ライブ通話や長時間の録音に対応したGoogleの音声認識\n  https://www.producthunt.com/products/gemini-6\n- CabinCRM：Macで使えるシンプルな買い切り型CRM\n  https://www.producthunt.com/products/cabincrm\n- Trash Day：Mac向けの週次ゴミ箱自動清掃アプリ\n  https://www.producthunt.com/products/trash-day-3\n- LockView：ロック中のMacで動画視聴、ウェブ閲覧、アプリ共有ができるツール\n  https://www.producthunt.com/products/lockview\n- Treehouse：チームとAIエージェントのための共有フォルダ\n  https://www.producthunt.com/products/treehouse-2\n- Sitepeel：あらゆるウェブサイトのデザイン、フォント、カラー、素材をコピー\n  https://www.producthunt.com/products/sitepeel\n- DocsAlot Support Widget：ドキュメントを読み込ませてサイトに設置できるAIサポートウィジェット\n  https://www.producthunt.com/products/docsalot-2\n- ScrubiMail：メール送信前にアドレスの有効性を検証\n  https://www.producthunt.com/products/scrubimail\n- Google MedGemma 2：スマートフォンでも動くGoogleのオープンな医療用AIモデル\n  https://www.producthunt.com/products/google\n- Bloop: Gentle Weight Tracker：仲間と励まし合いながら穏やかに続けられる体重管理アプリ\n  https://www.producthunt.com/products/bloop-gentle-weight-tracker",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "1 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- GitHub Copilotにおける意思決定モデルの活用\n  https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-13"
+    }
+  ]
+}
