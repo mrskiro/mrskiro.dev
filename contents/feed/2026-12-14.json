@@ -1,0 +1,61 @@
+{
+  "fetchedAt": "2026-12-14T09:12:10.977Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [736pt] アルツハイマー病関連の論文における画像の使い回しを発見 | AIの使用に対する懸念や先行研究との比較が議論されている\n  https://news.ycombinator.com/item?id=50870018\n- [652pt] Ask HN：あなたが楽観視していることは何ですか？ | ローカルAIの進化や文化の脱デジタル化に期待の声\n  https://news.ycombinator.com/item?id=50872798\n- [623pt] abc予想の証明について | OpenAIによるリーマン予想などの公開に関する驚きと検証\n  https://news.ycombinator.com/item?id=50867875\n- [587pt] AIエージェントが300台以上のモニターからキーを取得し、HDCP 2.xの暗号化を突破 | DRMの無意味さを歓迎し、HDCPの廃止を望む声が多数\n  https://news.ycombinator.com/item?id=50869724\n- [525pt] Vulkan 1.4対応のM4 Mac用Linux、M5発売間近、Gravity Linuxリリース | Apple製ハードウェアの魅力とLinuxの対応に期待が集まる\n  https://news.ycombinator.com/item?id=50880229\n- [518pt] 猫なでシミュレーター | 懐かしさを感じる作りで、犬バージョンも求める声がある\n  https://news.ycombinator.com/item?id=50869171\n- [516pt] 新しいサーバーへの第一歩 | AnsibleやCaddyの活用など、具体的な初期設定の工夫が話題\n  https://news.ycombinator.com/item?id=50876802\n- [490pt] アップルストアのサブスクリプション試用版の登録について | 店舗スタッフのノルマや近年のストアの質の変化に不満の声\n  https://news.ycombinator.com/item?id=50864336\n- [486pt] 若年層の視聴者がAI生成コンテンツへの関心を失いつつある | 若年層だけでなく幅広い世代でAIコンテンツ離れが進んでいる\n  https://news.ycombinator.com/item?id=50883914\n- [485pt] 医療費に苦しむアメリカ市民の一方で、医療業界のCEOは43億ドルを手にする | 高額な医療保険への怒りと、CEOの報酬の影響についての議論\n  https://news.ycombinator.com/item?id=50875995",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "4 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- Apple、2027年にスマートグラスや多数のiPhoneを投入か\n  https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/\n- Claudeユーザーが最も求めるのは「AIの安全性」\n  https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n- ネットで拡散する「AI製バイキング画像」の裏にある事情\n  https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/\n- テトリスなどのビデオゲームがAIによるサイバー攻撃を防ぐ可能性、研究で判明\n  https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "sourceName": "Simon Willison",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "OpenAIの新モデル「GPT-6.3 Astra」が、画像生成とC++やBlenderのコード出力を組み合わせて高度な3D・2Dアニメーションやゲームを作り出す能力が話題という記事。",
+      "publishedAt": "2026-12-14",
+      "ogImage": "https://static.simonwillison.net/static/2026/triptych.jpg"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Brandy — ChatGPT、Gemini、Perplexityがあなたをどう評価しているか確認しよう\n  https://www.producthunt.com/products/brandy-6\n- Knowmad — 自分専用のWikiと、あらゆるトピックを扱えるポッドキャスト\n  https://www.producthunt.com/products/knowmad\n- Alrighty — 10倍快適になったメール体験\n  https://www.producthunt.com/products/alrighty\n- Ralio — AIエージェントの決済におけるガードレール、ID管理、監査\n  https://www.producthunt.com/products/ralio\n- Enio — パソコン上の作業を代行するローカルAIエージェント\n  https://www.producthunt.com/products/enio\n- SocialInbox — ThreadsとXをGmailやOutlook風の受信トレイで管理\n  https://www.producthunt.com/products/socialinbox\n- Jason AI GTM Harness — AIエージェント内に9人の専門家を揃えたGTMチーム\n  https://www.producthunt.com/products/reply-io\n- Searchlight — Macのアプリ、ファイル、Codex・Claudeのスレッドを横断検索\n  https://www.producthunt.com/products/searchlight-3\n- PixVerse V7 — 高速かつ精密な制作を実現する主力AI動画モデル\n  https://www.producthunt.com/products/pixverse\n- own.page 2.0 — リンクを1つ貼るだけ。AIが「Bento」風の自己紹介リンクを作成\n  https://www.producthunt.com/products/own-page",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Sculpta：グラウンド・トゥルースとなる生物学的学習データ\n  https://sculpta.bio/",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "7 Articles",
+      "url": "https://thebridge.jp/category/news-and-column/",
+      "summary": "- 医薬品など失敗できない荷の輸送をAIで管理するZoomlogi、シードとシリーズA合算で2,800万ドルを調達\n  https://thebridge.jp/2026/12/zoomlogi-28m\n- 医療機器・製薬の規制対応をAIで自動化するREMATIQ、シリーズAで2,300万ドルを調達\n  https://thebridge.jp/2026/12/rematiq-series-a\n- 誤り訂正を各量子ビットに組み込む量子コンピュータのNord Quantique、シリーズAを総額6,400万ドルに\n  https://thebridge.jp/2026/12/nord-quantique-series-a-64m\n- OIST発、オピオイドの効き目を高める薬を開発するシュレゼン、シードで4億円を調達\n  https://thebridge.jp/2026/12/surzen-seed\n- OpenAI、GPT-6.3 Astraを公開——1つの依頼に何時間も取り組む「永続モード」をCodexとAPIに\n  https://thebridge.jp/2026/12/openai-gpt-6-3-astra\n- 夜勤者向けの仮眠デバイスを開発するVIE、JR東日本スタートアップが出資\n  https://thebridge.jp/2026/12/vie-jre-startup\n- 尿でがんのリスクを調べる「マイシグナル」のCraif、約15億円を調達——米国で製品の立ち上げへ\n  https://thebridge.jp/2026/12/craif-15oku",
+      "ogImage": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/02/bridge-site-icon-2026.png?fit=192%2C192&ssl=1",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "sourceName": "GitHub Trending",
+      "title": "Weekly Trending",
+      "url": "https://github.com/trending?since=weekly",
+      "summary": "- magnitudedev/magnitude：GPU、RAM、SSD間でモデルを分散させ、日常のMacやPC上で実行できるようにするオープンソース推論エンジン。Apple Silicon、NVIDIA、AMD、Intel、またはCPU単体で動作。 ⭐8,800/week\n  https://github.com/magnitudedev/magnitude\n- RinDig/icm-architect：エージェントのスキル：あらゆるプロセス、アイデア、問題をICMワークスペース（エージェントアーキテクチャとしてのフォルダ構造）に設計、または既存のフォルダをそれに再構築する ⭐5,251/week\n  https://github.com/RinDig/icm-architect\n- langbot-app/LangBot：チャット内で動作するAIエージェント - Workflow、Agent、Knowledge、Plugins / Discord、Slack、LINE、Telegram、WeChat、飛書、釘釘、QQ、WhatsApp、Matrix向けBot。ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw / hermes agent、Multicaなどと統合 ⭐4,981/week\n  https://github.com/langbot-app/LangBot\n- mksglu/context-mode：ツール出力をコーディングエージェントのコンテキストウィンドウに入れないようにする無料のローカルプラグイン。サンドボックスとSQLite FTS5検索により、コンテキスト内のデータ量を99%削減。Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLIなど4種類以上のエージェントに対応。テレメトリーゼロ。 ⭐3,596/week\n  https://github.com/mksglu/context-mode\n- jesdga95/basalt：NVIDIA Blackwell向けに最適化されたローカル推論エンジン ⭐3,397/week\n  https://github.com/jesdga95/basalt\n- BitterSecurity/Decepticon：レッドチーム向けの自律型ハッキングエージェント ⭐3,924/week\n  https://github.com/BitterSecurity/Decepticon\n- thesysdev/openui：生成UIのためのオープンスタンダード ⭐4,643/week\n  https://github.com/thesysdev/openui\n- Niko1221/Strata：あらゆるコンシューマー向けハードウェアで動作する大型AIモデル：Windows/Linux/Mac向けのワンクリックインストール。Strata推論エンジンはIntel、AMD、Nvidia、Appleのすべてのハードウェアをサポート。 ⭐9,653/week\n  https://github.com/Niko1221/Strata\n- koala73/worldmonitor：オープンソースのリアルタイムグローバルインテリジェンスダッシュボード、REST API、MCPサーバー — ライブの地政学、紛争、海上交通の要衝、市場、カントリーリスク。 ⭐2,340/week\n  https://github.com/koala73/worldmonitor\n- stablyai/orca：独自のサブスクリプション（Claude Code、Grok、Agy、Codexなど）を使用してBotのフリートを実行できるOrca。デスクトップ、モバイル、リモートランタイムで利用可能。 ⭐19,830/week\n  https://github.com/stablyai/orca",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-14"
+    }
+  ]
+}
