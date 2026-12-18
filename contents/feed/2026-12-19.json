@@ -1,0 +1,133 @@
+{
+  "fetchedAt": "2026-12-18T23:57:38.129Z",
+  "entries": [
+    {
+      "sourceName": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "summary": "OpenAIが、AI研究における人間の監視体制や、実験設計時にCodexが行う判断の追跡結果を測定。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "summary": "OpenAIがChatGPTにインテリジェントUIを実装した技術スタックの解説。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "ChatGPTとAPIに、リアルタイムで視覚と音声のやり取りができる全二重ビデオ機能「GPT-Live-1.2」が追加。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAIモデルをEtchedチップ向けに最適化し、わずか28時間で限界性能の97%に到達。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "ChatGPTのマーケティング向け新プラグインで、顧客調査からキャンペーン案や広告文を自動作成可能に。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "summary": "GPT-5.6は処理の高速化とトークン削減を実現し、GPT-6はバグ検出の修正率が20%向上。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "Claude Code",
+      "title": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "summary": "- [Added] MCPサーバーのスキルが一般提供（GA）になりました\n- [Added] claude -p --output-format json に earlier_results を追加しました。バックグラウンド作業が別のターンを開始した際の前回のターンの回答が含まれます\n- [Added] ブロックされたサイトやコマンドを拒否して次のプロンプトに進むための ctrl+x d を追加しました\n- [Added] Ghosttyとkittyのフルスクリーン文字起こしに画像サムネイルを追加しました（サードパーティプロバイダーを除く）。クリックで拡大、または CLAUDE_CODE_IMAGE_THUMBNAILS=0 で無効化できます\n- [Added] フルスクリーン表示時にホバーでリンクのアドレスを表示するツールチップを追加しました（サードパーティプロバイダーを除く）\n- [Added] Ghostty、kitty、footのフルスクリーン表示でボタンやリンクにハンドポインターを追加しました（サードパーティプロバイダーを除く）\n- [Added] Claude Opus 4.1の提供終了警告を追加しました。Bedrock版は2027年1月8日、Vertex版は2026年9月14日に終了します。/model で切り替えてください\n- [Added] claude doctorに組織のポリシーによってClaude in Chromeが無効化されている場合とそのポリシーキーを表示するセクションを追加しました\n- [Added] macOSおよびLinux向けに、設定内のWindowsスタイルサンドボックスパスや、マネージド設定の sandbox.enabled: false に対するclaude doctorの警告を追加しました\n- [Added] Mods: モデルから非表示になるアプリ専用MCPツール（_meta.ui.visibility: [\"app\"]）を呼び出すための { asApp: true } オプションを $.mcp.call に追加しました\n- [Fixed] 無効なマネージドサンドボックス値（falseなど）によりサンドボックスが有効化され、すべてのサイトがブロックされる不具合を修正しました（2.1.352の回帰バグ）\n- [Fixed] 古いマーケットプレイスでの掲載停止と forceRemoveDeletedPlugins が有効な状態で、プラグインの移行前にプラグインの設定・シークレット・データが削除される不具合を修正しました\n- [Fixed] Claude Codeを起動したフォルダの名前変更や削除後に、サブエージェントが空のフォルダで起動する不具合を修正しました（2.1.348の回帰バグ）\n- [Fixed] --teleport が他所からのプッシュ後にクラウドセッションのブランチへの切り替えを拒否する不具合を修正しました（2.1.348の回帰バグ）\n- [Fixed] Bashツール内の find コマンドで -prune と -delete を併用した際に除外フォルダ内のファイルが削除される不具合を修正しました（macOSおよびLinux）\n- [Fixed] チェックポイントのない会話への /resume の後、直前の会話のみが編集したファイルを /rewind が上書きまたは削除する不具合を修正しました\n- [Fixed] コンパクションされたセッションを再起動なしで再開した後の /rewind での誤ったテキスト復元や、取り消したプロンプトで変更されたファイルがスキップされる不具合を修正しました\n- [Fixed] Claudeが小さなファイルの他の行を@-メンションした際や、Claudeの読み取り中に保存されたJupyterノートブックの上書きが発生する不具合を修正しました\n- [Fixed] claude purge が類似名のプロジェクトと共有されているメモリや他のファイルを削除する不具合を修正しました\n- [Fixed] サーバーが先に接続を閉じた際（Pythonのurllibなど）にサンドボックス化されたコマンドがHTTPSダウンロードの末尾を取り逃す不具合を修正しました（#99650）\n- [Fixed] Bedrock、Vertex、Foundry環境やテレメトリー無効時に、キュー内のメッセージやバックグラウンドタスクのレポートが停止した作業を再開してしまう不具合を修正しました\n- [Fixed] セッションがバックグラウンドに移行中のターミナル終了時にバックグラウンドコマンドが停止する不具合を修正しました\n- [Fixed] Ctrl+X Ctrl+K でバックグラウンドエージェントを停止した際に完了したバックグラウンドコマンドや結果がClaudeに見落とされる不具合を修正しました\n- [Fixed] 途中でフォールバックモデルに切り替わった返答時に claude -p およびSDKが空の結果を返す不具合を修正しました\n- [Fixed] バックグラウンド作業や別セッションのメッセージによって後続のターンが開始された際、structured_output が欠落する不具合を修正しました\n- [Fixed] 非常にネストの深い入力を持つツール呼び出しを行った後、会話内の後続のメッセージすべてがAPIエラーで失敗する不具合を修正しました\n- [Fixed] システムプロンプトが空白のみの場合にすべてのターンが400エラーで失敗する不具合を修正しました\n- [Fixed] --tools \"\" で全ツールが無効な場合にClaudeが架空のツール呼び出しやテスト結果を記述する不具合を修正しました\n- [Fixed] 1つのキュー内ツール呼び出しに「No」と答えた際にすべての呼び出しを拒否したとみなされる不具合を修正しました\n- [Fixed] 短いスリープやPlaywrightの browser_wait_for の直後にClaudeが行ったツール呼び出しが待機終了前に実行される不具合を修正しました\n- [Fixed] Opus 5で実行した際に安全性チェックの失敗により自動モードが一部のアクションを拒否する不具合を修正しました\n- [Fixed] 設定で内蔵のWebSearchやWebFetchが無効な場合に自動モードでMCPウェブ検索・取得ツールが使用されない不具合を修正しました\n- [Fixed] 自動モードへ切り替えた後も、Claudeが事前に並べたファイル読み取りや検索が承認を求め続ける不具合を修正しました\n- [Fixed] フックによって変更されたツール呼び出しに対して自動モードが一度拒否を行い、Claudeが再送信を強いられる不具合を修正しました\n- [Fixed] ファイル、Chrome、ワークフローに関して自動モードが確認を求めた理由がパーミッションプロンプトに表示されない不具合を修正しました\n- [Fixed] SubagentHandback経由でレポートするサブエージェントを SubagentStop フックがブロックできない不具合を修正しました\n- [Fixed] プロジェクト外のフォルダでBashコマンドが終了した後、FileChangedフックがマッチャーファイルに対して発火しなくなる不具合を修正しました\n- [Fixed] 長時間のセッションにおいて、添付画像やファイルが新しいツールのスクリーンショットより前にドロップされる不具合を修正しました\n- [Fixed] 多数のツールや大きな指示ファイルを持つセッションで、アイドル時のコンパクションが毎一時停止ごとに繰り返される不具合を修正しました\n- [Fixed] 自動コンパクションが失敗し続けた際にClaude DesktopのCodeタブとクラウドセッションが何も表示しない不具合を修正しました\n- [Fixed] HTTPサーバーの通知ストリームのみが切断された際や質問への回答待ちの際にMCPツール呼び出しが失敗する不具合を修正しました\n- [Fixed] 再起動後に「Invalid session ID」等のエラーを返すHTTP MCPサーバーにClaude Codeが再接続しない不具合を修正しました\n- [Fixed] HTTPサーバーが別のリクエストの認証情報を拒否した後にMCPツール呼び出しが二重実行されるケースを修正しました\n- [Fixed] 接続されたローカル（stdio）MCPサーバーからの標準エラー出力がデバッグログから漏れる不具合を修正しました\n- [Fixed] サーバー接続直後に実行されたツール呼び出し中にMCPツールリストの変更が取りこぼされる不具合を修正しました\n- [Fixed] サーバーの再起動待ちのMCPツール呼び出しをStopが終了させられない不具合を修正しました\n- [Fixed] git-lfsが欠如している状態でgitがGit LFS用に設定されている場合にプラグインのインストールや更新が失敗する不具合を修正しました\n- [Fixed] /plugin等実行後のEnterキー長押しにより、誤ってプラグインがインストールされたり有効/無効が切り替わる不具合を修正しました\n- [Fixed] claude plugin install --config が新しいオプション値を保存した後に「already installed」としか表示しない不具合を修正しました（#102304）\n- [Fixed] 拡張子のために読み込まれないファイルに対して claude plugin validate --strict が成功してしまう不具合を修正しました（#114158）\n- [Fixed] 起動時にCtrl+Cを押すか終了のために長押しした際、ログイン更新中のClaude Codeからサインアウトさせられることがある不具合を修正しました\n- [Fixed] CLAUDE_CONFIG_DIRが独自設定で指定されている場合に起動時に保存されたログインが読み込まれない不具合を修正しました\n- [Fixed] 組織がEnterpriseに移行した後、次の /login までClaude CodeがTeamプランのままになる不具合を修正しました\n- [Fixed] Proxy-Connection: close またはALPNなしで送信された接続をリセットするプロキシの背後で、組織ポリシーとマネージド設定が読み込まれない不具合を修正しました\n- [Fixed] ログインファイルが exec で別のシェルを起動する場合にBashコマンドが実行されない不具合を修正しました\n- [Fixed] デスクトップアプリのCodeタブですべてのBashコマンドが低速なログインファイルを再び待ち受ける不具合を修正しました\n- [Fixed] セッションフォルダやネットワーク/WSLフォルダが存在しない場合にGrepやGlobが「No files found」と答える不具合を修正しました\n- [Fixed] Claudeが許可/ブロックされたサイトをURL形式やワイルドカード付きで記述した際にウェブ検索が失敗する不具合を修正しました\n- [Fixed] サイトが接続を拒否した際にWebFetchがhttp://アドレスをHTTPSに切り替えたことを通知しない不具合を修正しました（#100990）\n- [Fixed] 大規模リポジトリのインデックス作成中に /clear を実行した後に @ がファイルを見つけられなくなる不具合を修正しました\n- [Fixed] コミットのないgitリポジトリ内でバックグラウンドセッションがファイルを編集できない不具合を修正しました\n- [Fixed] プロンプトがファイルパスで始まる場合にultrathinkが無視される不具合を修正しました\n- [Fixed] Ctrl+Cで中断された場合に claude install が成功と報告する不具合を修正しました\n- [Fixed] Claudeが最初の20件を超えるクラウドのスケジュール済みタスクを見落とす不具合を修正しました\n- [Fixed] モノレポのルートから起動した際に /run-skill-generator がアプリ既存の実行スキルを見落とす不具合を修正しました（#81842）\n- [Fixed] 読み取り失敗のたびに「bash output unavailable」通知が別のClaude Codeプロセスのせいにする不具合を修正しました（#89161）\n- [Fixed] メモリと分離機能を持つサブエージェントが親セッションのディレクトリに空のメモリフォルダを残す不具合を修正しました（#103308）\n- [Fixed] キュー内のコマンドやメッセージの後、またはチームメイトのレポート後にサンドボックスのネットワークプロンプトが消える不具合を修正しました\n- [Fixed] サンドボックスプロンプトの表示中にブロックされたコマンドのクリック、ウィンドウリサイズ、バックグラウンドセッションを開くなどを行うとフルスクリーンがクラッシュする不具合を修正しました\n- [Fixed] claude agents が長い質問を1行に切り詰める不具合を修正しました\n- [Fixed] サンドボックスがネットワークアクセスをブロックしたコマンドの出力にClaude向けの指示が表示される不具合を修正しました\n- [Fixed] Windows Terminalから起動したWSLセッションでの色合いが褪せる不具合を修正しました（#96982）\n- [Fixed] ポート番号の後に中国語、日本語、韓国語が続く場合にリンクが破損する不具合を修正しました\n- [Fixed] vimモードがラテン語の単語と隣接する日本語、中国語、韓国語のテキストを1つの単語として扱う不具合を修正しました（#103206）\n- [Fixed] /diff が作成ファイルごとに余分な空行をカウントする不具合を修正しました（#93710）\n- [Fixed] ホイール回転後のurxvtでのマウス移動時のフルスクリーンモードスクロールに関する不具合を修正しました（#110876）\n- [Fixed] /stats の箇条書きがチャートの色と一致しない不具合を修正しました（#85473）\n- [Fixed] VoiceOverがmacOS Terminalのスクリーンリーダーモードで一部の短い返答をスキップする不具合を修正しました\n- [Fixed] VoiceOverがmacOS Terminalのスクリーンリーダーモードで最初のエスケープ候補の一部しか読み上げない不具合を修正しました\n- [Fixed] VoiceOverがmacOS Terminalのスクリーンリーダーモードで新しいパーミッションモードを読み上げない不具合を修正しました\n- [Fixed] NVDAがWindowsのスクリーンリーダーモードでyes/noの質問の一部をスキップする不具合を修正しました\n- [Fixed] Agent teams: エージェントがブロック中のタスクを主張した際にTaskUpdateが警告しない不具合を修正しました（#101029）\n- [Fixed] Mods: $.config.set で設定したテーマが再起動まで適用されず $.config.list() に表示されない不具合を修正しました（#102379）\n- [Fixed] Mods: フックによる秘匿がない場合に $.mcp.call が structuredContent、_meta、長い結果を失う不具合を修正しました（#115958）\n- [Fixed] Remote Control: Claudeの作業中にターミナルセッションへ送信されたコマンドの回答がターン終了後にしか表示されない不具合を修正しました\n- [Fixed] Remote Control: テレメトリー無効時に返答がリアルタイムではなく完了後にのみ表示される不具合を修正しました\n- [Fixed] Remote Control: ブロックされたサイトやコマンドのプロンプトが他のデバイスに届かない不具合を修正しました\n- [Fixed] Windows: 低速なGitリポジトリでコマンド停止直後にスクリプトがファイル移動に失敗する大半のケースを修正しました（2.1.348の回帰バグ）\n- [Improved] Bashのパーミッションプロンプトを改善しました：相対パスの rm -r 単体に対しコマンド実行フォルダを表示します\n- [Improved] 自動モードがコマンドをブロックした後のプロンプトを改善しました：コマンドの説明を表示し、ブロック理由がある場合のみ表示されます\n- [Improved] ワークフローを改善しました：クラウドおよびRemote Controlセッションで再起動後に自動継続可能になり、再開時は順序違いで完了したエージェントを再実行しません\n- [Improved] Bedrock、Vertex、Foundryおよびテレメトリー無効時の自動コンパクションを改善しました\n- [Improved] デスクトップアプリで使用したセッションでの claude --resume を改善しました：アプリのClaudeへのメモを自分のメッセージとして表示せず1行にします\n- [Improved] ターン中のCPU使用率を改善しました。特に多数のパーミッションルールがある場合に効果的です\n- [Improved] /claude-api スキルを改善しました：C#のManaged AgentsやRuby/Rustのバッチ・ファイル向けガイドを追加しました\n- [Changed] ANTHROPIC_AUTH_TOKEN とカスタム ANTHROPIC_BASE_URL を使用するリクエストの x-api-key の扱いを変更しました\n- [Changed] 自動モードを変更し、すべてのプロバイダーで設定のブロックルール（permissions.deny等）をClaudeに常時表示するようにしました\n- [Changed] Claudeが提示するリンクからのMCPサインインを変更しました：ブラウザでの完了後、確認を求めます\n- [Changed] 起動時のフォルダ信頼ダイアログを変更し、ルールやフックの一覧の代わりに信頼するフォルダ/リポジトリ、1つの警告、ドキュメントリンクのみを表示するようにしました\n- [Changed] サンドボックスがブロックしたサイトに関するプロンプトを、ブロックされた呼び出しの下に2行で表示するように変更しました\n- [Changed] フォアグラウンドセッションにおいて、サンドボックスサイトの「常に許可」を /permissions でルールを削除した瞬間に即時解除されるように変更しました\n- [Changed] 実行中のサンドボックス化されたコマンドがネットワークアクセスを失う場合に /background が最初に確認を求めるように変更しました\n- [Changed] ウェブフェッチを、プロンプト下のサブエージェント行や別個のメッセージなしで単一のツール呼び出しとして表示するように変更しました\n- [Changed] Macの「視差効果を減らす」設定が有効な場合、ほとんどのアニメーションを静止するように変更しました\n- [Changed] /model などのダイアログを表示する際、サードパーティプロバイダーを除きフルスクリーンの文字起こし部分を暗くするように変更しました\n- [Changed] 不可視文字をU+コードとして表示し、コピーしたテキストにも含まれるように変更しました（サードパーティプロバイダーを除く）\n- [Changed] 大半のclaude.aiアカウントでのデスクトップ通知にセッション名とClaudeの返答の冒頭を表示するように変更しました\n- [Changed] ユーザー設定の disableAllHooks 等をプロジェクトの .claude/settings.json より優先しつつ settings.local.json よりは優先しないように変更しました\n- [Changed] サーバーの接続やセッションが失われた場合に mcp_tool フックがガードするアクションをブロックするように変更しました\n- [Changed] ゲートウェイのマネージド設定で sandbox.autoAllowBashIfSandboxed が有効な場合にClaude Codeが承認を求めるように変更しました\n- [Changed] claude plugin disable --all がデフォルトで有効なビルトインプラグインをそのまま維持するように変更しました\n- [Changed] 2027年1月6日以降、ネイティブインストールはリリースチャンネルが2.1.353より前のバージョンに戻ってもそのバージョンを維持するように変更しました\n- [Removed] 初めて自動モードに切り替えた際にターミナルに表示される長文の通知を削除しました\n- [Added] Self-hosted runner: claude self-hosted-agent-proxy経由でのClaude Tag設定のサポートを追加しました（パブリックベータ、Linux）\n- [Added] Self-hosted runner: Bashサンドボックス内のコマンドにセッションの代用トークンを渡す --hide-token-from-sandbox を追加しました（Windowsを除く）\n- [Fixed] Self-hosted runner: 安全性チェックに対し403で応答するゲートウェイの背後で自動モードセッションが古いモデルに移行する不具合を修正しました\n- [Changed] Self-hosted runner: ワークスペースの信頼がないgit読み取りが分割インデックスで失敗し、サブモジュールの検索を拒否するように変更しました（破壊的変更）\n- [Added] [VSCode] プラグインのインストールステップを開く /plugin install <plugin>@<marketplace> および /plugin install <plugin> --marketplace <source> を追加しました\n- [Fixed] [VSCode] ログインの有効期限切れ後、開いているウィンドウがMCPサーバーの起動とSessionStartフックの実行を毎分繰り返す不具合を修正しました\n- [Fixed] [VSCode] Opus 4.8未満のモデルで、編集がすでに解決したエディターエラーのためにClaudeが編集を繰り返すことがある不具合を修正しました\n- [Fixed] [VSCode] 提案された編集内の拒否された変更が、エディターが忙しい最中に残りの部分の承諾と同時にファイルに書き込まれてしまう不具合を修正しました\n- [Fixed] [VSCode] 低速なリモート接続経由で承諾したばかりの編集を提案されたdiffが取り消しているように見える不具合を修正しました\n- [Fixed] [VSCode] rmコマンドから除外したファイルをClaudeが再び削除しようとする不具合を修正しました\n- [Fixed] [VSCode] 保存できない場合や自動保存が無効な場合に、Claudeが読み取ったファイルに未保存の変更があることを認識しない不具合を修正しました\n- [Fixed] [VSCode] 手動セッションがプランニング中やスラッシュコマンドのみの保持時に別のモードで再開される不具合を修正しました\n- [Fixed] [VSCode] メッセージボックスから削除した選択行がリロード後に復活する不具合を修正しました\n- [Fixed] [VSCode] 別のタブやターミナルでサインインした後にディクテーションがサインインを要求する不具合を修正しました\n- [Fixed] [VSCode] 新しいデザインが workbench.colorCustomizations から foreground および textPreformat.foreground を無視する不具合を修正しました（#118110）\n- [Changed] [VSCode] ブロックされたサイトに関するサンドボックスからの質問を、メッセージボックス上のカードではなくブロックされたコマンドの下に短い回答付きで表示するように変更しました\n- [Changed] [VSCode] 開いているタブの一覧表示や最近のターミナルコマンドの読み取りを行うClaudeのツールを、テレメトリー無効時やBedrock等でも動作するように変更しました\n- [Changed] [VSCode] 「Anthropic Console」サインインでほとんどの設定においてAPIキーが作成されないように変更しました\n- [Added] [Claude Code on the web] クラウド環境セットアップスクリプト用に with-network-secrets を追加しました：会社のレジストリなどのネットワークシークレットを使用するコマンドの前に配置します\n- [Fixed] [Claude Code on the web] 稼働中のサブエージェントを待機している間に、自動チェックがClaudeにコミットとプッシュをしきりに促す不具合を修正しました\n- [Improved] [Claude Code on the web] スケジュール済みタスクの通知を改善しました：実行開始後に失敗した場合（利用制限を除く）にも通常は復旧するまで通知されます\n- [Changed] [Claude Code on the web] DSAまたはオリジナルのDiffie-Hellmanのみをサポートするサーバーからクラウドセッションへの接続を非推奨化しました：2027年1月4日以降に終了します\n- [Added] [Code Review] Code Review管理設定のコストCSVに「Pull request」の選択肢を追加しました：選択した日付範囲でレビューされたプルリクエストごとにレビュー回数とコストを1行で表示します\n- [Changed] [Code Review] コンパイラや型チェッカーが検知するようなエラーの探索を停止し、コード実行時に現れるバグにコメントが集中するようにCode Reviewを変更しました",
+      "ogImage": "https://avatars.githubusercontent.com/u/76263028?s=200&v=4",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [2490pt] Tell HN: カナダがプライバシーを侵害するC-22法案を可決、企業は撤退へ | プライバシー侵害や法的リスクへの懸念と怒りの声が多数\n  https://news.ycombinator.com/item?id=50927980\n- [1888pt] Claudeが生成した文章なんて読みたくない | AI生成物の無断使用や労力の非対称性に対する強い不満\n  https://news.ycombinator.com/item?id=50927814\n- [1643pt] Mistral 5 Nano と Flash | セキュリティ性能やコスパの良さが高く評価されている\n  https://news.ycombinator.com/item?id=50940325\n- [1617pt] C-22法案の可決は世代を超えた大失敗である | 政府の規制に対する落胆と、分散型アプリ開発の重要性\n  https://news.ycombinator.com/item?id=50936183\n- [1100pt] アンナのアーカイブよ永遠に | 閉鎖を惜しむ声や代替サイト、データの保存を急ぐ報告\n  https://news.ycombinator.com/item?id=50951237\n- [1019pt] さようならElectron: Runeで実現するネイティブデスクトップとウェブ | メモリ効率やRust製フレームワークの性能に注目が集まる\n  https://news.ycombinator.com/item?id=50936753\n- [922pt] エプスタインのシュレッダー文書を復元する | 文書復元の難しさや過去の類似事例についての議論\n  https://news.ycombinator.com/item?id=50930817\n- [820pt] あなたの街のHacker Newsコミュニティ | オフ会開催の意義やサービスの機能改善についての意見交換\n  https://news.ycombinator.com/item?id=50947153\n- [807pt] アンナのアーカイブのトランスワーム選別 | トレントの維持やストレージ確保、代替手段についての話題\n  https://news.ycombinator.com/item?id=50955002\n- [796pt] 最近のものは何もかもクソになった | サービスの品質低下や値上げへの共感と小規模企業への支持\n  https://news.ycombinator.com/item?id=50950460",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "7 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- a16zのスターパートナーMartin Casadoが語る、AIセキュリティの「終末」を恐れるべきではない理由\n  https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/\n- EFF、Googleに対し検索結果のAIを全員がオフにできるように要求し、AIを非表示にする拡張機能を公開\n  https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n- AnthropicはAI開発のペースを落としたい、しかしウォール街は加速に賭けている\n  https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n- TechCrunchの2027年イベントカレンダー発表：Disruptへの道程でオースティン、マイアミ、NYCなどを開催地へ\n  https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/\n- OpenAI、ChatGPTにライブビデオチャット機能を追加\n  https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\n- Thinking Machines、リアルタイムAIモデルの限定プレビュー版を公開\n  https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/\n- インドのディープテックの野望と、ベンチャーキャピタルのリスク許容度との衝突\n  https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Snap by Brila — 企業の動画1本からWebサイトを自動構築\n  https://www.producthunt.com/products/snap-by-brila\n- OpenQodex — 所有するAIサブスクを活用できるオープンソースAIコードレビュー\n  https://www.producthunt.com/products/openqodex\n- Spitball — チームのブレインストーミングを実行可能なプロトタイプへ変換\n  https://www.producthunt.com/products/spitball\n- ulpaso — AIで楽曲を制作し、トラックごとに編集\n  https://www.producthunt.com/products/ulpaso-2\n- Heedeo — クレジットカードの登録なしで無料トライアルの不正利用を防止\n  https://www.producthunt.com/products/heedeo\n- Inflow AI — あらゆるテキスト入力欄でコンテキストを理解するAI出力を活用\n  https://www.producthunt.com/products/meridian-16\n- Radiq — 繰り返しの業務を見つけ出して自動化を構築\n  https://www.producthunt.com/products/radiq\n- Dex Orchestration — エージェントのスピードで分析機能を本番環境へ迅速に展開\n  https://www.producthunt.com/products/dex-by-exmergo\n- Purrsuit — 友達と一緒に遊べる、癒やしの3D猫なでゲーム\n  https://www.producthunt.com/products/purrsuit-2\n- StackBlaze — AI生成アプリをプロトタイプから本番環境へ移行\n  https://www.producthunt.com/products/stackblaze",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Brookset、規制された取引所でのビジネスヘッジ向けインフラストラクチャを提供\n  https://brookset.com",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "4 Articles",
+      "url": "https://thebridge.jp/category/news-and-column/",
+      "summary": "- 患者に電話で寄り添うAIケアマネージャーの米Ellipsis Health、シリーズBで7,000万ドルを調達\n  https://thebridge.jp/2026/12/ellipsis-health-series-b\n- 建設現場の3次元計測「ラクソク」のFLIGHTS、シリーズAで累計約12億円を調達\n  https://thebridge.jp/2026/12/flights-series-a-final\n- AIモデルの「中身」を読み解く米Goodfire、シリーズCで2億ドルを調達\n  https://thebridge.jp/2026/12/goodfire-series-c\n- 産業廃棄物の手選別をロボットに任せるOrboh、インキュベイトファンドから6,000万円を調達\n  https://thebridge.jp/2026/12/orboh-pre-seed-incubate-fund",
+      "ogImage": "https://i0.wp.com/thebridge.jp/wp-content/uploads/2026/02/bridge-site-icon-2026.png?fit=192%2C192&ssl=1",
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "summary": "Databricksが企業のAI活用に向けたコンテキスト層「Unity Ontology」をオープンソース化し、巨額の資金調達を実施。",
+      "publishedAt": "2026-12-19",
+      "ogImage": "https://latent.space/og/card/post/databricks-unity-ontology/010a47a8ef35af2439194be294bb0c035499ea085c9bccd2e6140dc5882c5266.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "summary": "Atlassianの現状やAIを活用した開発プロセスの進化、エージェント時代のコラボレーションについて議論するポッドキャスト番組のエピソード。",
+      "publishedAt": "2026-12-19",
+      "ogImage": "https://latent.space/og/card/post/atlassian/8bf039c6f46dd90f8f9000e7376bb87510575a4f580d82a1d1b620f33e76bcec.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "summary": "Anthropicが数万件の生物学的予測と1億ドルの研究助成金プログラムを発表したほか、各社から新型AIモデルやコーディングエージェントが多数発表された週。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://latent.space/og/card/post/ainews-claude-conjectures/24fe7262387d91e761e586c5114485fe63058869b8c1218e937d8ed6d4d09e97.png"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "7 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- GitHub Copilotのモデル、2026年12月18日に提供終了へ\n  https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/\n- GitHub AppsがActionsワークフローを認証情報として信頼可能に\n  https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/\n- GitHub CopilotにGemini Heliumが導入\n  https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/\n- AI Scan、脆弱な暗号および従来型暗号の警告機能を追加\n  https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/\n- GitHub MobileにおけるCopilotの個別ポリシー設定が可能に\n  https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/\n- Copilot利用メトリクスにおけるVS Codeのエージェント数を修正\n  https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/\n- GitHub Copilotのアプリバージョン情報が利用メトリクスAPIで取得可能に\n  https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-19"
+    }
+  ]
+}
