@@ -1,0 +1,77 @@
+{
+  "fetchedAt": "2026-12-19T23:37:07.269Z",
+  "entries": [
+    {
+      "sourceName": "OpenAI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "summary": "Abundance Wealth Counselorsが、AIを活用して書類業務の自動化やカスタムツール構築、問題の早期発見を実現。",
+      "publishedAt": "2026-12-18",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1839pt] Anthropicが科学的自由に対する最大の脅威の一つになりつつある件 | クローズドモデルの制限や拒否姿勢に対する不満と擁護の意見が交錯\n  https://news.ycombinator.com/item?id=50965083\n- [1561pt] MIT + NO CLAUDEライセンス（MITNC-1.0）の登場 | 特定企業を排除するライセンスの有効性やオープンソースのあり方を議論\n  https://news.ycombinator.com/item?id=50966598\n- [1434pt] Anna's ArchiveのTorrentスウォーム整理 | トレントの状態表示の改善やデータのバックアップ、P2P保存策の提案\n  https://news.ycombinator.com/item?id=50955002\n- [1275pt] アンナのアーカイブよ永遠に | 代替サイトの紹介やバックアップの重要性を語るコメントが集まる\n  https://news.ycombinator.com/item?id=50951237\n- [1040pt] Wixが.comドメインの移管費用を返金後にアカウントを凍結し、所有権を主張 | 悪質な対応への怒りと、信頼できる専用レジストラ利用の勧め\n  https://news.ycombinator.com/item?id=50962809\n- [926pt] Tell HN: Opus 5.5が「生物学関連」のコード作成をすべて拒否する問題 | 研究現場での実務に支障が出ており、規制やオープンモデルへの移行を求める声\n  https://news.ycombinator.com/item?id=50968353\n- [863pt] あなたの街のHacker Newsコミュニティ | オフ会開催のアイデアや、ローカルコミュニティ運営の難しさについて議論\n  https://news.ycombinator.com/item?id=50947153\n- [830pt] 最近のあらゆるものがひどくなっている件 | 値上げやサポート終了への不満と、中小企業を応援しようという声\n  https://news.ycombinator.com/item?id=50950460\n- [807pt] Gemini Heliumについて | Googleの複雑なモデル命名規則への混乱と、性能の高さへの評価\n  https://news.ycombinator.com/item?id=50953587\n- [792pt] AnthropicのRattle言語 | 作者の登場や新言語リリース報告、AI時代におけるプログラミング言語の議論\n  https://news.ycombinator.com/item?id=50953345",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "2 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- FAAの内部告発者、AI導入により航空管制官が「混乱とフラストレーション」を感じていると指摘\n  https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/\n- Anthropic社、AI研究の制限は安全のためか、それとも競合他社の「足を引っ張る」ためか？\n  https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "sourceName": "laiso",
+      "title": "#30 GPT-6.3 AstraのPersistentモード",
+      "url": "https://blog.lai.so/2026-12-19/",
+      "summary": "OpenAIの新モデル「GPT-6.3 Astra」およびCodex CLIに搭載された「Persistentモード」の動作検証と特徴を解説した記事。",
+      "publishedAt": "2026-12-19",
+      "ogImage": null
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Once UI 3.x：AIエージェントがコードを書き、検証し、実行するデザインシステム\n  https://www.producthunt.com/products/once-ui-for-figma\n- polystatus.dev：わずか数秒でサイトのステータスページを作成できる無料ツール\n  https://www.producthunt.com/products/polylane\n- Agentrail：AIエージェントユーザーのための分析・評価・ゲートウェイツール\n  https://www.producthunt.com/products/agentrail-2\n- Helix GTM：GTM（Go-to-Market）の全タスクをAIツール化\n  https://www.producthunt.com/products/helix-gtm\n- Perplexity for Engineering：タスクの途中でモデルを切り替えるコーディングAIエージェント\n  https://www.producthunt.com/products/perplexity-ai\n- Wring 2.0：Mac上でオフライン動作し、AIへのペースト前に機密情報を自動マスキング\n  https://www.producthunt.com/products/wring\n- ElevenLabs Voice Changer v2：感情とタイミングをそのままに声を変換\n  https://www.producthunt.com/products/elevenlabs\n- DeepSeek-V4.1-Flash-1214：並列ツール実行に対応した、コンテキスト長100万トークンのオープンウェイトモデル\n  https://www.producthunt.com/products/deepseek\n- Muse Realtime Voice：200種類以上のプリセット音声を搭載したMetaのリアルタイム音声モデル\n  https://www.producthunt.com/products/meta-ai\n- NeedleVox：バイブコーディング（Vibe Coding）に最適な、Mac用オフライン音声入力ツール（容量4MB）\n  https://www.producthunt.com/products/needlevox",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "sourceName": "Anthropic",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Anthropicが、次期Opusモデルの事前学習を保留し、LLMの研究開発速度を落とすと発表。",
+      "ogImage": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- microsandbox：AIエージェントのための、いつでもどこでも使えるコンピューター\n  https://microsandbox.dev",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "summary": "今週はGoogleが高速な「Gemini Helium」やOpenAIが全二重音声の「GPT-Live-1.2」を発表したほか、Anthropicが生物学分野の予測検証に1億ドルを投じるなど各社のAIモデル発表や新機能が相次いだ。",
+      "publishedAt": "2026-12-19",
+      "ogImage": "https://latent.space/og/card/post/ainews-gpt-live-1-2/b6828099751af8362e907b9db563d8493a38eb2c339b7099910d29fe4caede3b.png"
+    }
+  ]
+}
