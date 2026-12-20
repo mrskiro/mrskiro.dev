@@ -1,0 +1,37 @@
+{
+  "fetchedAt": "2026-12-20T23:59:04.869Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [2848pt] Anthropicは科学の自由に対する最大の脅威の一つになりつつある | クローズドなモデルの制限や機能制限に対する不満が多く寄せられている\n  https://news.ycombinator.com/item?id=50965083\n- [2074pt] MIT + NO CLAUDEライセンス（MITNC-1.0） | OSIの定義に違反するこのライセンスの法的有効性や意義について議論\n  https://news.ycombinator.com/item?id=50966598\n- [1817pt] Tell HN: Opus 5.5が生物学関連のコードの処理を拒否する | 研究者からバイオ・化学分野でのClaudeの使いにくさを訴える声が続出\n  https://news.ycombinator.com/item?id=50968353\n- [1355pt] ウェブサイトからAnthropicのトラフィックをブロックしよう | AIクローラーをブロックする手法や、ビジネス上の損得について議論\n  https://news.ycombinator.com/item?id=50976255\n- [1169pt] Wixがcomドメインの移管費用を返金せずアカウントを凍結、さらに所有権を主張 | Wixのずさんな対応への批判と、専門のレジストラ利用を勧める声\n  https://news.ycombinator.com/item?id=50962809\n- [954pt] ClaudeのAPI料金を支払う必要はない | 高額なAPI料金やチームプランの制限に対する不満と代替手段の模索\n  https://news.ycombinator.com/item?id=50971112\n- [813pt] Tell HN: LinkedInがプレミアム販売のために詐欺的な手法を用いている | 解約のしにくさやダークパターン、悪質なプラットフォームへの批判\n  https://news.ycombinator.com/item?id=50968901\n- [809pt] AI研究に対するセーフガードの拡大について | 過剰なガードレールへの反発や、企業の姿勢に対する偽善だという指摘\n  https://news.ycombinator.com/item?id=50960304\n- [670pt] すでに手遅れである | モデルの信頼性や、AIによるスキル価値の低下に対する不安と議論\n  https://news.ycombinator.com/item?id=50978627\n- [643pt] Cloudflare、フィンガープリンティング回避を試みるユーザーをブロック | 通常のブラウザ設定やVPN利用でもブロックされる現状への不満\n  https://news.ycombinator.com/item?id=50975635",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "4 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- 映画『Dune』監督、「作品にAIは一切使っていない」と明言\n  https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/\n- 米上院、半導体輸出規制の新法案を可決\n  https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/\n- ティモシー・シャラメ、SNLの締めくくりでAIの規制を訴え\n  https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/\n- a16zのMartin Casado、AI分野で大成功を収め「ウエストワールド」の構築へ\n  https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Upwind：Cloudflare Workers向けオープンソースNext.jsランタイム\n  https://www.producthunt.com/products/upwind\n- Circul：日本全国1,600以上の自治体のゴミ収集日をお知らせ\n  https://www.producthunt.com/products/circul\n- Helmo：MacBookのノッチに常駐するコーディングAIエージェント\n  https://www.producthunt.com/products/helmo\n- Tarry：手元のPC上でAIを動かせるパーソナルアシスタント\n  https://www.producthunt.com/products/tarry\n- NotchOne：Macのノッチを活用するコーディングエージェント＆便利ツール\n  https://www.producthunt.com/products/notchone\n- FolderKlick：Finderウィンドウをクリックして保存ダイアログを瞬時に移動\n  https://www.producthunt.com/products/folderklick\n- Awake：必要な時にMacの自動スリープを防ぐ常時起動ツール\n  https://www.producthunt.com/products/awake-6\n- Fish Audio Realtime1-Mini：遅延77msを実現したオープンウェイトの全二重音声AIエージェント\n  https://www.producthunt.com/products/fish-speech\n- Perch：Macのノッチで動くAIコーディングエージェント\n  https://www.producthunt.com/products/perch-15\n- ZizkaDB：AIエージェント向けオープンソース・コンプライアンスデータベース\n  https://www.producthunt.com/products/zizka-ai",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "sourceName": "GitHub Trending",
+      "title": "Weekly Trending",
+      "url": "https://github.com/trending?since=weekly",
+      "summary": "- BitterSecurity/Decepticon：レッドチーム向けの自律型ハッキングエージェント ⭐9,188/week\n  https://github.com/BitterSecurity/Decepticon\n- openai/plugins：OpenAIプラグイン ⭐3,634/week\n  https://github.com/openai/plugins\n- shanraisshan/claude-code-best-practice：バイブコーディングからエージェントエンジニアリングへ - 練習がclaudeを完璧にする ⭐4,166/week\n  https://github.com/shanraisshan/claude-code-best-practice\n- twobirdsfly/Hentai-Park：クロスプラットフォーム対応の成人向けコンテンツ集約クライアント：画像、動画、ASMR、小説、ゲームリソースをサポートし、統合検索、ランキング、再生、購読、オフラインダウンロード、プライバシー保護を提供 ⭐11,441/week\n  https://github.com/twobirdsfly/Hentai-Park\n- Ray-lea/Argus：RustとGPUI Kitで構築された、モダンなWindows用タスクマネージャー ⭐11,610/week\n  https://github.com/Ray-lea/Argus\n- Leonxlnx/cinetic：コーディングエージェントの指示により、コードからシネマティックなローンチフィルムやモーションデザインを生成 ⭐3,162/week\n  https://github.com/Leonxlnx/cinetic\n- mksglu/context-mode：コーディングエージェントのコンテキストウィンドウにツール出力を入れない、無料のローカルプラグイン。サンドボックスとSQLite FTS5検索によりコンテキストのデータ量を99%削減。Claude CodeやCopilot CLIなどに対応し、テレメトリーはゼロ ⭐5,515/week\n  https://github.com/mksglu/context-mode\n- abhinavxd/libredesk：単一のバイナリで動作する、オープンソースのセルフホスト型カスタマーサポートデスク。Intercom、Zendesk、Chatwootの軽量な代替 ⭐1,794/week\n  https://github.com/abhinavxd/libredesk\n- google-gemini/gemini-skills：Gemini API、SDK、およびモデル/エージェントのインタラクションのためのスキル ⭐1,508/week\n  https://github.com/google-gemini/gemini-skills\n- magnitudedev/magnitude：GPU、RAM、SSDにモデルを分散させ、日常のMacやPC上で実行できるようにするオープンソースの推論エンジン。Apple Silicon、NVIDIA、AMD、Intel、またはCPU単体で動作 ⭐4,755/week\n  https://github.com/magnitudedev/magnitude",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-21"
+    }
+  ]
+}
