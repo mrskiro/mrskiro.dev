@@ -1,0 +1,101 @@
+{
+  "fetchedAt": "2026-12-23T00:50:11.375Z",
+  "entries": [
+    {
+      "sourceName": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "summary": "金融業界向けに高度な推論や検索、データ分析機能を強化した「ChatGPT for Financial Services」を発表。",
+      "publishedAt": "2026-12-23",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAIがモデルの学習開始や一時停止の判断に用いる、安全性評価の仕組みを解説。",
+      "publishedAt": "2026-12-22",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "OpenAI",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "summary": "OpenAIがトロントに新オフィスを開設し、現地での採用を開始。",
+      "publishedAt": "2026-12-22",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "Claude Code",
+      "title": "v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "summary": "- [Fixed] Bug fixes and reliability improvements",
+      "ogImage": "https://avatars.githubusercontent.com/u/76263028?s=200&v=4",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "sourceName": "Claude Code",
+      "title": "v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "summary": "- [Fixed] バグ修正と信頼性の向上",
+      "ogImage": "https://avatars.githubusercontent.com/u/76263028?s=200&v=4",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [2823pt] 「そのトークナイザーは渡せない」 | Anthropicの過剰な制限や開発者への介入姿勢に対する強い不満と批判の声。\n  https://news.ycombinator.com/item?id=50999227\n- [1783pt] さらば、Anthropic | 安全性重視の姿勢や利用規約への反発から、他社モデルへの乗り換え報告が相次ぐ。\n  https://news.ycombinator.com/item?id=50983207\n- [1674pt] Claudeが自身のウェブサイトのXSS診断を「Defense Access」なしで完了してくれない | 通常の開発作業やセキュリティ検証まで厳しすぎるガードレールに阻まれるとの悲鳴。\n  https://news.ycombinator.com/item?id=51002442\n- [1368pt] 他者から学んだ恩を仇で返すようなやり方ではないか | オープンな文化から乖離し、エコシステムを軽視するAnthropicの姿勢を危惧する意見。\n  https://news.ycombinator.com/item?id=50988103\n- [1284pt] Opus 5.6 と Sonnet 5.6 | 新モデルの性能や数学・研究への活用について議論が交わされている。\n  https://news.ycombinator.com/item?id=50995718\n- [1268pt] Mistral Discovery：科学者の手に渡ったフロンティアAI | 小型モデルの驚異的な性能やMistralの急速な台頭を称賛するコメントが多数。\n  https://news.ycombinator.com/item?id=51008586\n- [1262pt] Hacker News質問：Claude Codeからどこへ乗り換えましたか？ | 中国製オープンモデルや独自ハーネス、他社ツールへの移行先について情報交換。\n  https://news.ycombinator.com/item?id=51002896\n- [1252pt] AnthropicのMaxサブスクリプションを解約します | 過度な制限や性能低下に失望し、解約して他社サービスへ移行したという報告が続出。\n  https://news.ycombinator.com/item?id=51002983\n- [1246pt] Hacker News質問：AI以外の話題を取り上げる追加のフロントページを作れませんか？ | AI関連の話題に対する疲労感と、HNのあり方や代替サイトについての議論。\n  https://news.ycombinator.com/item?id=51004044\n- [1183pt] DeepSeekの低価格化がAnthropicに政府規制への働きかけをさせている可能性 | 大手が規制を求めて市場を保護しようとしている動きに対する冷徹な分析と批判。\n  https://news.ycombinator.com/item?id=51000839",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "6 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- FriendのAIペンダント、月額999ドルで「お使い」が可能に\n  https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/\n- 意識について自ら問い始めるAIエージェントたち\n  https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/\n- Cognition、AIコーディングエージェント「Devin」をiPhoneとiPadに対応へ\n  https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/\n- 「あなたのMuseと私のMuseを対話させ、スケジュールを調整しましょう」\n  https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/\n- 私たちは今、新たな暗号通貨戦争の真っ直中にあるのか？\n  https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/\n- インドの非営利団体、ライバルAIの搭載を認めない限りWhatsAppでのMuseブロックを独禁法規制当局に要求\n  https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Monophone：つながったまま連絡が取れるiPhone用「ダムフォン」モード\n  https://www.producthunt.com/products/noodle-seed\n- Claude Opus 5.6：コーディング・デザイン・3D制作に向けたAnthropicの新モデル\n  https://www.producthunt.com/products/claude\n- Pointy：Mac上のあらゆるものを指し示してClaudeやChatGPTに質問\n  https://www.producthunt.com/products/pointy-3\n- Abralo：AIエージェントの協調組織を構築する\n  https://www.producthunt.com/products/abralo\n- Gainflow：あらゆるウェブページをAIエージェント用のデータに\n  https://www.producthunt.com/products/gainflow-2\n- Hinode：環境を維持し自動停止するクラウドGPU\n  https://www.producthunt.com/products/hinode\n- Shell：あらゆるビジネスに向けたオーダーメイドソフトウェア\n  https://www.producthunt.com/products/shopify\n- MotionUIKit：AIエージェントが持っていなかった、デザインエンジニアの視点\n  https://www.producthunt.com/products/motionuikit\n- GPT-Ada：半導体・コード・ロボットのためのOpenAIのフロンティアモデル\n  https://www.producthunt.com/products/openai\n- Call.md：会議の最中に対話できるツール\n  https://www.producthunt.com/products/call-md",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Satorus Group：リスクとセキュリティのためのAI活用型インテリジェンス調査\n  https://www.satorusgroup.com/",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "summary": "Anthropic、OpenAI、Metaなどによる新型AIモデルや推論エンジンの発表、およびオープンソース界隈の動向とライセンス移行の動き。",
+      "publishedAt": "2026-12-22",
+      "ogImage": "https://latent.space/og/card/post/ainews-claude-opus-sonnet-5-6/58a9d1e2ea18e2fa20f8746309acf633261bc0b518287e43f3e78b465c5f9bac.png"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "2 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- シークレットスキャンにConfluent用デテクターを追加\n  https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/\n- パブリックモニタリングに汎用パターンのアラート機能を追加\n  https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-23"
+    }
+  ]
+}
