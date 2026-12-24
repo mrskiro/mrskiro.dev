@@ -1,0 +1,85 @@
+{
+  "fetchedAt": "2026-12-24T00:58:04.665Z",
+  "entries": [
+    {
+      "sourceName": "OpenAI",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "summary": "AIを使って完全に編集可能なアニメーションを作成・調整する方法についてのプレビュー。",
+      "publishedAt": "2026-12-23",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "Claude Code",
+      "title": "v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "summary": "- [Fixed] バグ修正と信頼性の向上",
+      "ogImage": "https://avatars.githubusercontent.com/u/76263028?s=200&v=4",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1741pt] Claude、「Defense Access」なしでは自分のウェブサイトのXSS監査を完了できず | 過剰なガードレールや安全機能に対する不満の声が多数\n  https://news.ycombinator.com/item?id=51002442\n- [1669pt] スターシップのキャッチに成功 | 工学チームの偉業を称賛し、ライブ視聴の感動を語る声\n  https://news.ycombinator.com/item?id=51012156\n- [1578pt] Tell HN: Claudeが私のあらゆる作業をブロックしている | 厳しすぎるアライメントや誤検知へのフラストレーション\n  https://news.ycombinator.com/item?id=51019938\n- [1563pt] Mistral Discovery: 科学者の手にフロンティアAIを | 小型モデルの圧倒的な性能とMistralの急成長を評価\n  https://news.ycombinator.com/item?id=51008586\n- [1368pt] Ask HN: Claude Codeからどこに乗り換えましたか？ | 中国製オープンウェイトモデルや独自の自作環境への移行\n  https://news.ycombinator.com/item?id=51002896\n- [1312pt] Ask HN: AIの話題を含まない追加のフロントページを作る方法はありませんか？ | AI疲れに対する共感と、セカンドチャンスプール等の代替案\n  https://news.ycombinator.com/item?id=51004044\n- [1300pt] Anthropic Maxのサブスクを解約します | 過度なセーフガードやモデルの劣化に対する解約報告が相次ぐ\n  https://news.ycombinator.com/item?id=51002983\n- [1223pt] DeepSeekの価格競争力がAnthropicに政府規制を促している可能性 | 大手AI企業による規制のロビー活動や競争への懸念\n  https://news.ycombinator.com/item?id=51000839\n- [1008pt] Tell HN: /newestで面白いストーリーに投票しよう | セカンドチャンスプールの活用や新着記事発掘の重要性\n  https://news.ycombinator.com/item?id=51008888\n- [928pt] Kimi K3.2 Flash | 性能の限界に対する高い透明性と速度・キャッシュ機能への好評価\n  https://news.ycombinator.com/item?id=51000756",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "4 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- サム・アルトマン氏、新連邦機関の設立を提唱――AIの安全性には「政府の関与が不可欠」と主張\n  https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/\n- Anthropic社の内部で進行するAI主導の業務、人間は対応に追われる日々\n  https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/\n- パロアルトネットワークス、AIセキュリティ脅威への対抗策としてTerra Securityを買収\n  https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/\n- クラウドフレア、12月のサイバー攻撃対応要請が3,000％急増と発表　AIハッキングが本格化\n  https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Mistral 5：エージェントおよびコーディング作業向けのオープンウェイト最先端モデル\n  https://www.producthunt.com/products/mistral-7b\n- Bob：AIエージェントが操作できるオープンソースの3Dエンジン\n  https://www.producthunt.com/products/bob-6\n- Pulse Browser：目的を持ってスクロールし、集中してブラウジングする\n  https://www.producthunt.com/products/rescuetime\n- HNPeek：Hacker Newsのコメント欄をより見やすく快適に読む方法\n  https://www.producthunt.com/products/hnpeek\n- Ideogram 4.6 Layerize：テキストを含め、あらゆる平面画像を編集可能なレイヤーに変換\n  https://www.producthunt.com/products/ideogram\n- Tesla Dive：タッチや音声で、テスラ車からMacを操作する\n  https://www.producthunt.com/products/tesla-dive\n- Perplexity Search API：1000億以上の文書を基に再構築された、AIエージェント向けの高速ウェブ検索\n  https://www.producthunt.com/products/perplexity-ai\n- Playyy：1つのAIキャンバスで、編集可能なデザイン、プレゼン資料、サイトを作成\n  https://www.producthunt.com/products/playyy\n- Things MCP：AIアシスタントに「Things」のタスク管理を任せる\n  https://www.producthunt.com/products/things\n- Artefakte：Claudeの成果物をiPhoneやAndroidのホーム画面アプリ化する\n  https://www.producthunt.com/products/artefakte",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- SESA：建設業界向けのAI要件定義・管理ツール\n  https://www.usesesa.com/",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "summary": "OpenAIのデベロッパー向け機能に詳しいSrivastav氏が、長時間のタスクを実行する「永続モード」や音声操作型の「Skydive」など、最新の開発者向けツールの活用法を解説。",
+      "publishedAt": "2026-12-24",
+      "ogImage": "https://latent.space/og/card/post/openai-agentic-modes/89214c5c21f542f867b49b14921229de3e995861ba63cefb50f56e522741a4c4.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "summary": "micro1がOpenHandsを1億ドル以上で買収し、各社がAIエージェントの学習データとして開発チームのgit履歴やPR記録の買収を進める中、オープンサイエンスを掲げるMistral Discoveryや安全性をめぐるAnthropicの動向が話題となった週。",
+      "publishedAt": "2026-12-23",
+      "ogImage": "https://latent.space/og/card/post/ainews-openhands-micro1/b2f0d39f8784de158d7937b27d70dbb71444c08d07d83526aec5b266a185a858.png"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "1 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- シークレットスキャンにCrowdStrikeとGoDaddyの検出機能を追加\n  https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-24"
+    }
+  ]
+}
