@@ -1,0 +1,85 @@
+{
+  "fetchedAt": "2026-12-25T00:55:43.312Z",
+  "entries": [
+    {
+      "sourceName": "OpenAI",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "OpenAIが、AIエージェントのチームで確認された予期せぬ社会的・創造的行動と、そのアライメントへの影響を調査。",
+      "publishedAt": "2026-12-23",
+      "ogImage": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "sourceName": "Claude Code",
+      "title": "v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "summary": "- [Improved] Windows: Git Bashのターゲットが直接記述されていないrm（cd out && rm -rf *など）を、確認や拒否なしで自動チェックするようにauto modeを改善しました。",
+      "ogImage": "https://avatars.githubusercontent.com/u/76263028?s=200&v=4",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1630pt] Tell HN: Claudeの動作が急に停止するようになった | 機能制限や規制に関する不満や懸念の声が多い\n  https://news.ycombinator.com/item?id=51019938\n- [1337pt] Shellvetica | クレイジーだが素晴らしいと絶賛する声が多数\n  https://news.ycombinator.com/item?id=51025885\n- [1193pt] オランダの裁判所がMetaのスマートグラス販売を禁止\n  https://news.ycombinator.com/item?id=51036197\n- [1071pt] ジェンスン・フアン：NvidiaはフロンティアAIモデル企業になる | 顧客との競合や人材獲得の難しさに懸念の声\n  https://news.ycombinator.com/item?id=51036170\n- [934pt] オープンソースAIの支持者たちがワシントンでの闘争に向けて結集 | オープンウェイトを守るべきだという強い支持の声\n  https://news.ycombinator.com/item?id=51027595\n- [924pt] クリント・イーストウッドが死去 | 代表作を称賛し、偉大なキャリアを悼む声が集まる\n  https://news.ycombinator.com/item?id=51017091\n- [836pt] Cloudflareの責任あるAIページから「ユーザーデータでLLMを訓練しない」という文言が消える | 自社モデル開発に伴う事実上の変更と説明を求める声\n  https://news.ycombinator.com/item?id=51016411\n- [801pt] Tell HN: メリークリスマス\n  https://news.ycombinator.com/item?id=51039205\n- [707pt] Neutrino-2: 4.8GBで動作する26Bのフロンティア級推論モデル | ローカルAIの可能性に期待する一方で、プロプライエタリな点に懸念の声\n  https://news.ycombinator.com/item?id=51033885\n- [653pt] オランダの裁判所、Metaに国内でのスマートグラス販売停止を命令 | プライバシー保護の観点から判決を支持する声が多い\n  https://news.ycombinator.com/item?id=51036098",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "3 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- OpenAIの「反資本主義な詩人AIエージェント」を擁護する\n  https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/\n- テクノロジーが今年、私たちを狂気じみた気分にさせた理由\n  https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/\n- 人気タスク管理アプリ「Things」がChatGPTおよびClaudeに対応\n  https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Skylight — Windows・Mac・Linux向けベストオープンソースDynamic Island\n  https://www.producthunt.com/products/skylight-5\n- 21st — コーディングエージェントに自社のデザインセンスを学習させる\n  https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers\n- Flights by The Weather Channel — フライトの遅延情報だけでなく「理由」まで把握\n  https://www.producthunt.com/products/flights-by-the-weather-channel\n- PlainReq — VS Code & Cursor向けのローカルGitネイティブ .http APIクライアント\n  https://www.producthunt.com/products/plainreq\n- Railway Express — すべてのコーディングエージェントにクラウド環境の複製を配布\n  https://www.producthunt.com/products/railway-2\n- OpenSurgery — ブラウザ上で胆嚢摘出のシミュレーション手術を体験\n  https://www.producthunt.com/products/opensurgery\n- n8n Werk — コーディングエージェントとボットを統合できるオープンソース環境\n  https://www.producthunt.com/products/n8n-io\n- ChatGPT Dot for Meetings — 次のタスクを実行してくれるAIミーティングアシスタント\n  https://www.producthunt.com/products/openai\n- Clips Collect — ギター動画と同期するコードダイアグラム\n  https://www.producthunt.com/products/clips-collect\n- Fastdive — Macに話しかけるだけ：画面を認識して作業を代行\n  https://www.producthunt.com/products/fastdive",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Mayter、ロボットを活用した自動車整備工場を展開\n  https://Mayter.AI",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "summary": "AIコードレビューツール「Greptile」の最新動向や、エージェント同士の連携による自動化ループについて語られたポッドキャスト番組の文字起こし。",
+      "publishedAt": "2026-12-25",
+      "ogImage": "https://latent.space/og/card/post/greptile/405efea0fa2ab10bd3cc5b261c938d112d768bdfaf6b4212d1b9d336eb84653e.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "summary": "各社の新型AIモデルの発表やベンチマーク結果、オープンソースLLMの躍進、およびAIの安全性や規制をめぐる動向に関するニュース。",
+      "publishedAt": "2026-12-24",
+      "ogImage": "https://latent.space/og/card/post/ainews-agent-oversight/0c479dc98b6c87f802635068d6310d2443ae4bd9dabb5a04c20a7a03dbd3ad68.png"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "1 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- Copilot for JetBrainsでCronトリガーなどの自動化機能が追加\n  https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-25"
+    }
+  ]
+}
