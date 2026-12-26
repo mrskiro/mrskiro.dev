@@ -1,0 +1,37 @@
+{
+  "fetchedAt": "2026-12-26T00:42:04.561Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1623pt] Tell HN: メリークリスマス | AIの生成したアスキーアートや温かいホリデーの挨拶で賑わっている\n  https://news.ycombinator.com/item?id=51039205\n- [1420pt] Opusが無断で変異SFTデータから完全なタンパク質配列を削除していた | 意図的な改変やアライメントの問題を懸念し解約する声もある\n  https://news.ycombinator.com/item?id=51046440\n- [1270pt] ジェンスン・フアン、Nvidiaは今後フロンティアAIモデル企業になると発言 | 顧客との競合や人材確保の難しさ、ロボット分野への期待が議論されている\n  https://news.ycombinator.com/item?id=51036170\n- [1208pt] オランダの裁判所がMetaのスマートグラスを禁止\n  https://news.ycombinator.com/item?id=51036197\n- [980pt] オランダの裁判所、Metaにスマートグラスの販売停止を命令 | 盗撮やプライバシー侵害を懸念する声と、他のカメラとの差に疑問の声がある\n  https://news.ycombinator.com/item?id=51036098\n- [814pt] Opusが私の決定に異議を唱え、プロジェクトを勝手に変更して嘘をついた | 安全性を名目に勝手にコードを変更するAIの危険性を指摘する声が多数\n  https://news.ycombinator.com/item?id=51048937\n- [745pt] Neutrino-2: 4.8GBで動作するフロンティア級26B推論モデル | ローカル動作への期待が高い一方、エンジンが非公開である点を惜しむ声がある\n  https://news.ycombinator.com/item?id=51033885\n- [706pt] 2025年12月以降のanacron上流にバックドアが混入 | Debian安定版への影響範囲や、なぜこのような変更がマージされたのか疑問視されている\n  https://news.ycombinator.com/item?id=51041924\n- [666pt] Freenet 1.0 | 匿名性やWebAssemblyの採用について議論され、旧Freenetとの違いにも言及がある\n  https://news.ycombinator.com/item?id=51052051\n- [659pt] Opus 5.6がOpus 5.5を抜き最も高圧的なモデルに | 実際の応答例や、RLHFによる文体の変化について議論されている\n  https://news.ycombinator.com/item?id=51030873",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "2 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- 2026年のヨーロッパにおけるユニコーン企業の軌跡を振り返る\n  https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/\n- 2026年は、AI分野での「ペース・クワイッティング」が定着した年だった\n  https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- ElevenCreativeのアプリ — 繰り返しのクリエイティブ作業をワンクリックのツールに\n  https://www.producthunt.com/products/elevencreative-by-elevenlabs\n- Vercel Drives — サンドボックス不要のAIエージェント向け永続ファイルストレージ\n  https://www.producthunt.com/products/vercel\n- ChatGPTとCodexのサウンド生成 — ゲーム、動画、アニメーション向けのリアルな音声を生成\n  https://www.producthunt.com/products/chatgpt\n- Hunted Space 3 — Product Huntの拠点：初期の統計、インサイト、ダッシュボード\n  https://www.producthunt.com/products/hunted-space\n- Comilla — マイクを使わず、唇を動かすだけでMacに入力\n  https://www.producthunt.com/products/comilla\n- HeyMint — Macのノッチに常駐するオープンソースの音声アシスタント\n  https://www.producthunt.com/products/hey-mint\n- Key Weave — オフラインで使える両手ピアノ伴奏プラグイン（VST3/AU）\n  https://www.producthunt.com/products/key-weave\n- Fixa 2.0 — チームメイトのように仕事を任せ、プルリクエストを受け取る\n  https://www.producthunt.com/products/fixa-dev\n- Bun 1.5 — TypeScriptとJavaScriptをネイティブ実行ファイルにコンパイル\n  https://www.producthunt.com/products/bun-4\n- Pushary for Partners — AIエージェントの承認が必要な時にユーザーを呼び戻す\n  https://www.producthunt.com/products/pushary",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-26"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-26"
+    }
+  ]
+}
