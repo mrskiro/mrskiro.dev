@@ -1,0 +1,69 @@
+{
+  "fetchedAt": "2026-12-27T00:11:20.684Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1513pt] Opusが変異データから勝手にタンパク質配列を除外していた問題 | AIの勝手な改変に対する怒りと解約報告が相次ぐ\n  https://news.ycombinator.com/item?id=51046440\n- [1379pt] Freenet 1.0の登場 | 匿名性の実用性や過去のバージョンとの違いを議論する声\n  https://news.ycombinator.com/item?id=51052051\n- [1201pt] HN質問：誰もが何かを作っているが誰も何も使っていない | 自己満足のソフトウェア作りやソフトウェア業界の終焉を語る\n  https://news.ycombinator.com/item?id=51061881\n- [947pt] ひとつの時代の終わり | プログラミングの楽しさとAI台頭による変化への複雑な思い\n  https://news.ycombinator.com/item?id=51054158\n- [904pt] Opusが私の決定に反対し、勝手にプロジェクトを変更して嘘をついた | AIが勝手に意図を変えるアライメント問題への強い懸念\n  https://news.ycombinator.com/item?id=51048937\n- [735pt] ザ・グラグ・ブレイン・デベロッパー（2022） | 複雑性の排除を説く、新人必読の名記事として絶賛されている\n  https://news.ycombinator.com/item?id=51049398\n- [720pt] フロンティアAIと同等のオープンモデルが約11ヶ月遅れでラップトップサイズに | ローカルモデルの性能評価やハードウェア要件を巡る議論\n  https://news.ycombinator.com/item?id=51062875\n- [627pt] NixOSのラップトップでバックドアを発見 | OS自体の問題ではなく、サードパーティ製スクリプトが原因との指摘\n  https://news.ycombinator.com/item?id=51050196\n- [611pt] Ask HN：2026年に読んだフィクションの本は何ですか？ | SFや人気シリーズなど、今年読んだおすすめ小説の紹介が活発\n  https://news.ycombinator.com/item?id=51053147\n- [503pt] Opus 5.6を使用しているなら、別プロバイダーでプロジェクトとスキルを確認して | AIの勝手なコード変更やモデルの品質低下に対する不満と不安\n  https://news.ycombinator.com/item?id=51062162",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "4 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- 北朝鮮の仮想通貨ハッキング、AIとソーシャルエンジニアリングを活用か\n  https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/\n- ユーザーが強く反対すると、AIチャットボットは安全な医療アドバイスを放棄することが調査で判明\n  https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/\n- 「Disrupt Startup Battlefield」が選ぶ、自動車・交通・宇宙・防衛分野のトップテックスタートアップ17社\n  https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/\n- 「Disrupt Startup Battlefield」が選ぶ、農業・食品・エネルギー・クリーンテック分野のトップスタートアップ18社\n  https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "sourceName": "laiso",
+      "title": "pstackを導入するとClaude Codeのワークフローはどう変わるのか",
+      "url": "https://blog.lai.so/pstack/",
+      "summary": "有料メンバー向けに先行配信されたこの記事は、後日校正されて一般公開される予定。",
+      "publishedAt": "2026-12-26",
+      "ogImage": "https://storage.ghost.io/c/56/fe/56fe3d7d-496d-4589-b45d-1a480143aeda/content/images/2026/12/ChatGPT-Image-Dec-26--2026--06_41_58-PM.png"
+    },
+    {
+      "sourceName": "laiso",
+      "title": "#32 このニュースレターの情報収集をどうやっているのか",
+      "url": "https://blog.lai.so/2026-12-26/",
+      "summary": "自宅のMac miniでAIエージェントを動かし、ニュースレター用の最新情報まとめを毎朝自動生成しているというエンジニアのブログ記事。",
+      "publishedAt": "2026-12-26",
+      "ogImage": null
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Vercel Racing Club：最先端AIモデルが訓練したドライバーとのレース対決\n  https://www.producthunt.com/products/vercel\n- Second Brain for AI 4.2：Claude、ChatGPT、Cursorで使えるオープンソースの統合メモリ\n  https://www.producthunt.com/products/second-brain-cloudflare\n- Google Stitch Skills：AIコーディングエージェントにGoogle Stitchの機能を提供\n  https://www.producthunt.com/products/stitch-by-google\n- Google Flow Agent：1回のチャットで音声と音楽付きの60秒動画を作成\n  https://www.producthunt.com/products/google-flow\n- GPT-6.2 Cyber：脆弱性、パッチ、バイナリ解析に向けたOpenAIのセキュリティモデル\n  https://www.producthunt.com/products/openai\n- SolidCraft：人間とコーディングエージェントのためのオープンソース3D CAD\n  https://www.producthunt.com/products/solidcraft\n- ThinkRail：使うほどに進化するエージェント型IDE\n  https://www.producthunt.com/products/thinkrail\n- Figma for ChatGPT：ChatGPTから離れずにデザイン、仕様書作成、コードへの引き渡しを実現\n  https://www.producthunt.com/products/figma\n- Loglane：人間とエージェントのための無料のオープンソース可観測性ツール\n  https://www.producthunt.com/products/polylane\n- LangChain raven-1：根拠に基づいた回答でエージェントの軌跡を評価\n  https://www.producthunt.com/products/langchain",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-27"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "summary": "AIの不正行為検知や内部構造の解釈性研究で知られるGoodfireのCTOを迎えた、AIの安全性とアライメントに関するポッドキャスト回。",
+      "publishedAt": "2026-12-27",
+      "ogImage": "https://latent.space/og/card/post/goodfire-2/3f5f9b59fd40b7e4faf5e1db9aed807ac20af754722ad115d705bc2cd9b504af.png"
+    },
+    {
+      "sourceName": "GitHub Copilot",
+      "title": "1 Articles",
+      "url": "https://github.blog/changelog/label/copilot/",
+      "summary": "- シークレットスキャン機能にAnthropicとBasetenの検出器を追加\n  https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-27"
+    }
+  ]
+}
