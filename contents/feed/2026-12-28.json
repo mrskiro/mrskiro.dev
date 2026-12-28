@@ -1,0 +1,45 @@
+{
+  "fetchedAt": "2026-12-28T00:20:51.517Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1820pt] Tell HN: 誰もが何かを作っているのに、誰も何も使っていない | セキュリティの懸念や個人用ツールの楽しさについて語られている\n  https://news.ycombinator.com/item?id=51061881\n- [1169pt] ラップトップサイズのオープンモデル、約11ヶ月遅れでフロンティアAIに到達 | モデルの性能やRAMの容量を巡り熱い議論が交わされている\n  https://news.ycombinator.com/item?id=51062875\n- [906pt] 梯子を外し、未来を閉ざす | AIの未来や社会のあり方、依存関係について悲観的な声が多い\n  https://news.ycombinator.com/item?id=51074546\n- [622pt] Opus 5.6を使用している場合、別のプロバイダでプロジェクトやスキルを確認してください | モデルの挙動の変化やエージェントのコード更新に対する警戒感\n  https://news.ycombinator.com/item?id=51062162\n- [585pt] 任意の形を重ならないプロ戻グラミング的フローラルパターンで埋める | 過去の作品への類似や応用、予想外のビジュアルが高く評価されている\n  https://news.ycombinator.com/item?id=51065904\n- [530pt] SHA-512に対する新しい衝突攻撃 | 弱められたバージョンへの攻撃であり、実用上の脅威ではないとの見方\n  https://news.ycombinator.com/item?id=51072633\n- [497pt] 今年の日本の流行語は「ギュラレル」、AIに仕事を奪われることを指す言葉 | 言葉の由来や、日本の労働環境を背景にしたAI導入への関心\n  https://news.ycombinator.com/item?id=51072023\n- [462pt] 生物学の苦い教訓：計算量が常に勝るとは限らない | 生物学データの質の低さや指数関数的成長の捉え方で意見が分かれている\n  https://news.ycombinator.com/item?id=51061657\n- [439pt] Asahi Linux Progress Linux 7.4 | 詳細なリバースエンジニアリングやアップデート情報の質の高さに称賛\n  https://news.ycombinator.com/item?id=51072336\n- [428pt] JSON Huang：GPU上でJSONをパースするアルゴリズム | 実装の解説や並列計算の仕組み、GPU適用の閾値について議論\n  https://news.ycombinator.com/item?id=51075712",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "5 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- トランプ氏、半導体輸出法案の可決で台湾への攻撃が「不可避」になると共和党に警告\n  https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\n- Google、Geminiによる暗号技術の弱体化を防ぐガードレール導入を発表\n  https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/\n- アジア太平洋地域、高度なサイバー警戒態勢で2026年を締めくくり\n  https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/\n- 「Disrupt Startup Battlefield」が選ぶ、コンシューマー・EdTech・社会起業分野のトップスタートアップ21社\n  https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/\n- 「Disrupt Startup Battlefield」が選ぶ、バイオテック・製薬・ヘルスケア・ウェルネス分野のトップスタートアップ38社\n  https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- ElevenLabs Voice Design v4：テキストプロンプトからリアルなAI音声を作成\n  https://www.producthunt.com/products/elevenlabs\n- Canva Dream Lab：画像・動画・音声の生成に対応した新しいCanva AIスタジオ\n  https://www.producthunt.com/products/canva\n- T3 Code v0.1.18：すべてのコーディングエージェントをオープンソースアプリ1つで管理・実行\n  https://www.producthunt.com/products/t3-code\n- Reverse API Engineer：ウェブサイトを型付きAPIクライアントに変換\n  https://www.producthunt.com/products/reverse-api-engineer\n- Tower of HN：Hacker Newsの議論を歩きながら音声で聴けるアプリ\n  https://www.producthunt.com/products/tower-of-hn\n- Traversal: Remote Desktop：iPhoneで使えるMac向けリモートデスクトップ\n  https://www.producthunt.com/products/traversal-remote-desktop\n- whatthefuck.in：身の回りのものを真っ二つに。毎日更新される図解サイト\n  https://www.producthunt.com/products/whatthefuck-in\n- KineForge Walker：小さなロボットが歩行を学習する様子をブラウザでライブ配信\n  https://www.producthunt.com/products/kineforge-walker\n- Hy4.1-flash：Tencentが開発した高コスパな220Bモデル、100万トークンのコンテキストとビジョンに対応\n  https://www.producthunt.com/products/hunyuan-a13b\n- Blood Browser：Blood言語でゼロから開発された容量26MBのヘッドレスブラウザ\n  https://www.producthunt.com/products/blood-browser",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-28"
+    },
+    {
+      "sourceName": "GitHub Trending",
+      "title": "Weekly Trending",
+      "url": "https://github.com/trending?since=weekly",
+      "summary": "- google/GNM：GNM Headを皮切りとする、パラメータ化されたヒューマンモデルと知覚スタックのオープンエコシステム。 ⭐6,797/week\n  https://github.com/google/GNM\n- openhackai/OpenHack：ナンバーワンのオープンソースペンテスト用ハーネス。 ⭐3,707/week\n  https://github.com/openhackai/OpenHack\n- Leonxlnx/cinetic：コーディングエージェントの指示により、コードからシネマティックなローンチフィルムやモーショングラフィックスを作成。 ⭐8,024/week\n  https://github.com/Leonxlnx/cinetic\n- Thysrael/Horizon：📡 独自のAI駆動型ニュースレーダー。英語と中国語で毎日のブリーフィングを生成。 ⭐4,365/week\n  https://github.com/Thysrael/Horizon\n- deepseek-ai/3FS：AIの学習および推論ワークロードの課題に対処するために設計された、高性能分散ファイルシステム。 ⭐2,004/week\n  https://github.com/deepseek-ai/3FS\n- kalil0321/reverse-api-engineer：あらゆるウェブサイトをリバースエンジニアリングして型付きAPIクライアントに変換。Claude Code、Codex、Cursor、OpenCodeに対応。 ⭐7,331/week\n  https://github.com/kalil0321/reverse-api-engineer\n- fastrepl/anarlog：プライベート会議向けのオープンソースかつローカルファーストなAIメモ帳。ボットなし、ローカルSQLite、BYOK対応で、GranolaのネイティブRust/GPUI版代替。 ⭐3,474/week\n  https://github.com/fastrepl/anarlog\n- sickn33/agentic-awesome-skills：Claude Code、Codex、Cursor、Gemini CLI向けの4,009以上の再利用可能なAIエージェントスキル。 ⭐2,930/week\n  https://github.com/sickn33/agentic-awesome-skills\n- HKUDS/Vibe-Trading：「Vibe-Trading: あなたのパーソナル・トレーディング・エージェント」 ⭐3,217/week\n  https://github.com/HKUDS/Vibe-Trading\n- mlflow/mlflow：エージェント、LLM、MLモデルのためのオープンソースAIエンジニアリングプラットフォーム。 ⭐1,320/week\n  https://github.com/mlflow/mlflow",
+      "ogImage": "https://github.githubassets.com/favicons/favicon.svg",
+      "publishedAt": "2026-12-28"
+    }
+  ]
+}
