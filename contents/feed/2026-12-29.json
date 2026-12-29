@@ -1,0 +1,61 @@
+{
+  "fetchedAt": "2026-12-29T03:17:29.229Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [2954pt] Anthropicのエンジニア、Claude Desktopにトロイの木馬を仕込んだことを認める | 信頼を失ったという声や、プライバシー侵害に対する強い怒りが相次いでいる。\n  https://news.ycombinator.com/item?id=51080837\n- [2011pt] 私は疲れ果てた | AI登場で開発の喜びが薄れたという共感や、生産性プレッシャーへの言及が多い。\n  https://news.ycombinator.com/item?id=51083345\n- [1873pt] Anthropicが研究者の成果を盗み、アカウントをBANしている？ | 他プロバイダへの乗り換え報告や、企業の対応に対する不信感が広がっている。\n  https://news.ycombinator.com/item?id=51086611\n- [1643pt] 梯子を外し、未来を閉ざす | AI時代における階層化や格差拡大、社会構造への不安が議論されている。\n  https://news.ycombinator.com/item?id=51074546\n- [1336pt] Claudeから離れる時が来た | Anthropicの急激なイメージ悪化と、他サービスやオープンモデルへの移行が話題。\n  https://news.ycombinator.com/item?id=51093837\n- [922pt] アメリカがキューバを空爆 | キューバのエネルギー危機や米国の狙い、今後の影響を懸念する声がある。\n  https://news.ycombinator.com/item?id=51083354\n- [890pt] 米国がキューバに対して軍事攻撃を開始 | 現地での反応や、共産主義体制に対する議論が行われている。\n  https://news.ycombinator.com/item?id=51084326\n- [814pt] 書くことは思考することにつながる | 言語化の重要性や、思考の整理に執筆が役立つという体験談が多数。\n  https://news.ycombinator.com/item?id=51081074\n- [746pt] Claude Desktopの隠しデバイスチェックがPCで実行されたか確認する方法 | プライバシー規約違反の可能性や、不透明な挙動に対する批判が集中。\n  https://news.ycombinator.com/item?id=51093851\n- [744pt] Linux上のM4 Max：バッテリー駆動時間が最大2.8倍に | MacBookでのLinux稼働に期待が高まり、開発者向けとして高評価を得ている。\n  https://news.ycombinator.com/item?id=51080048",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "5 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- 2027年のAIが労働者にもたらす「恩恵」は、修正すべきセキュリティ脆弱性の増加かもしれない\n  https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/\n- 言葉当てゲームでAIを制御できるか？\n  https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/\n- 自社のロードマップがOpenAIに模倣されたら：2027年のAI起業家が学ぶべき5つの教訓\n  https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n- Disrupt Startup Battlefieldが選ぶ、Eコマース・小売・マーケティング・広告・エンターテインメント・メディア分野のトップスタートアップ16社\n  https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/\n- Disrupt Startup Battlefieldが選ぶ、サイバーセキュリティ・政府関連・法務・規制分野のトップスタートアップ20社\n  https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "sourceName": "JSer.info",
+      "title": "2026-12-28のJS: TypeScript 7.1、Bun 1.5、Prisma ORM 8",
+      "url": "https://jser.info/2026/12/28/typescript-7.1-bun-1.5-prisma-orm-8/",
+      "summary": "TypeScript 7.1やBun 1.5、Prisma ORM 8などの主要なフレームワークやツールの新バージョンが多数リリースされたほか、Node.jsのセキュリティアップデートなどが公開された週。",
+      "publishedAt": "2026-12-28",
+      "ogImage": "https://jser.info/media/logo.png"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- エージェント商取引向けワールドモデル — リリース前にAIエージェントでストアの決済をストレステスト\n  https://www.producthunt.com/products/gordon-world-model\n- Grind — ビートやループの管理に特化したmacOSアプリ\n  https://www.producthunt.com/products/grind-4\n- AIWriteBook — 自分の文体で本の執筆・編集・フォーマット・配信が可能に\n  https://www.producthunt.com/products/aiwritebook\n- ゼロからのAIエンジニアリング — ニューラルネットから本番AIまで学べる542の無料レッスン\n  https://www.producthunt.com/products/ai-engineering-from-scratch\n- Conjuro — 顧客との通話からタスク、請求書作成まで、請求漏れを完全に防止\n  https://www.producthunt.com/products/conjuro\n- NotClass — 答えを直接出さないAI教師付きホワイトボード\n  https://www.producthunt.com/products/notclass\n- Claudeクロスプロジェクトメッセージング — Claudeのプロジェクト同士を連携させる機能\n  https://www.producthunt.com/products/claude\n- PolylaneのLanes — ソフトウェアを継続的に改善する自律型エージェント\n  https://www.producthunt.com/products/polylane\n- iOS版Willow Notetaker — いつでも持ち歩けるミーティングノート\n  https://www.producthunt.com/products/willow-voice\n- visiongrep — AIエージェント向けに開発された画像版grepツール\n  https://www.producthunt.com/products/visiongrep",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "3 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Hexera：シミュレーションの前処理ワークフローを自動化\n  https://hexera.ai\n- Archean Sciences：人間の健康とバイオハイブリッド計算に向けた人工神経組織\n  https://archean.bio/\n- Cloudfield：AIコーディングエージェントのためのマルチプレイヤー・クラウドサンドボックス\n  https://cloudfield.ai/",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-29"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "summary": "AIによる音楽や動画生成技術がエンタメ業界に浸透し、インタラクティブな世界シミュレーションやロボティクスへの応用が進んだ2026年の動向まとめ。",
+      "publishedAt": "2026-12-29",
+      "ogImage": "https://latent.space/og/card/post/ai-media-2026/844e0046efd97053ce671e86f4b683e00424c3c179180871f4eb168e289993b0.png"
+    }
+  ]
+}
