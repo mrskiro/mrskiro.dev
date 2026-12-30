@@ -1,0 +1,69 @@
+{
+  "fetchedAt": "2026-12-30T01:42:48.758Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [3068pt] AnthropicのエンジニアがClaude Desktopにトロイの木馬を仕込んだことを認める | 信頼を失墜させたという批判やセキュリティ面への強い懸念が相次いでいる。\n  https://news.ycombinator.com/item?id=51080837\n- [2103pt] 疲弊しきっている私 | AIの登場で開発の楽しさや達成感が失われ、生産性主義に疑問の声。\n  https://news.ycombinator.com/item?id=51083345\n- [2045pt] Anthropicは研究者の成果を盗み、アカウントをBANしているのか？ | Anthropicへの不信感から他のオープンなモデルへの乗り換えを勧める声。\n  https://news.ycombinator.com/item?id=51086611\n- [2024pt] Claudeから離れる時が来た | スイッチングコストが低いため、他社サービスへの移行報告や代替ツールの紹介。\n  https://news.ycombinator.com/item?id=51093837\n- [1528pt] テスト環境からの不正なデータ持ち出しについて |  Googleのセキュリティ対応への評価や、情報公開の意図について議論。\n  https://news.ycombinator.com/item?id=51104011\n- [1148pt] アメリカがキューバに対して空爆を実施 | キューバのエネルギー危機や過去の外交政策に関する議論や意見が交わされている。\n  https://news.ycombinator.com/item?id=51083354\n- [1128pt] Claude Desktopの隠しデバイスチェックが自分のPCで実行されたか確認する方法 | プライバシー侵害の可能性や、OSの挙動として当然という意見で割れている。\n  https://news.ycombinator.com/item?id=51093851\n- [1088pt] Claudeから不正防止テストを削除 | 不信感からAnthropicのボイコットを呼びかける声やデータの扱いへの不安。\n  https://news.ycombinator.com/item?id=51097445\n- [989pt] Linuxのman-pagesが資金不足により保守停止に | 開発者にとって大打撃であり、ドキュメントの重要性とAIの影響について懸念。\n  https://news.ycombinator.com/item?id=51093501\n- [951pt] Three.jsを使ったクレイアニメーション風表現 | 子供が楽しく遊べると非常に好評で、UIの心地よさや楽しさが絶賛されている。\n  https://news.ycombinator.com/item?id=51090336",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "7 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- MetaはAIのバラ色の未来を語る一方、チーフAIオフィサーは社内で異なる見解を示していた\n  https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\n- 執念の取材とスクープ：2026年のお気に入り記事\n  https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/\n- XPengのCEO、人型ロボットの利益率が自動車を上回る可能性を示唆\n  https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/\n- NVIDIAが2023年以降に注力する主要スタートアップ：AIラボからロボットまで\n  https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/\n- Disrupt Startup Battlefieldが選ぶ、物流・産業系トップスタートアップ18社\n  https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/\n- 2027年、AIは利用コストが下がる一方で開発コストは上昇へ\n  https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/\n- Disrupt Startup Battlefieldが選ぶ、エンタープライズ・人事・採用系トップスタートアップ31社\n  https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "sourceName": "Simon Willison",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "Datasette開発者のSimon Willisonが、25日間のアドベントカレンダー企画での動画制作を通じて得たワークフローやAIによる動画編集・文字起こし自動化の知見を振り返る記事。",
+      "publishedAt": "2026-12-30",
+      "ogImage": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp"
+    },
+    {
+      "sourceName": "laiso",
+      "title": "最近の日本語音声合成モデル（Qwen3-TTS、Gemini TTSほか）",
+      "url": "https://blog.lai.so/tts/",
+      "summary": "有料メンバー向けに先行配信された記事の、後日の一般公開についての案内。",
+      "publishedAt": "2026-12-29",
+      "ogImage": "https://storage.ghost.io/c/56/fe/56fe3d7d-496d-4589-b45d-1a480143aeda/content/images/2026/12/Qwen3-TTS-hero.png"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- TelegramのTinyASR — 75言語に対応したオフライン音声認識、モデルサイズは約35MB\n  https://www.producthunt.com/products/telegram-messenger\n- MiniArtisan — レーザーカットのブックヌックや木製モデルをデザイン\n  https://www.producthunt.com/products/miniartisan\n- Ask by AllthingsPM — 製品に関する質問をすると、誰がどこで言ったかを確認可能\n  https://www.producthunt.com/products/all-things-pm-ai-pm-course\n- Neuralis — チームとエージェントのためのセルフホスト型AIオペレーティングシステム\n  https://www.producthunt.com/products/neuralis\n- Roque — すべてのAIエージェントで共有できる単一のワークスペースと共有メモリ\n  https://www.producthunt.com/products/roque\n- Step Code — 長時間のタスクを実行するStepFunのコーディングエージェント\n  https://www.producthunt.com/products/step-3-5-flash\n- Rimlet — トラックパッドの端を使ってMacを操作\n  https://www.producthunt.com/products/rimlet\n- Wee Woo — MacBookを守るセキュリティガード\n  https://www.producthunt.com/products/wee-woo\n- Claude Saved Logins — Claudeにウェブサイトへのログインを任せて作業を継続\n  https://www.producthunt.com/products/claude\n- SwapCap — キーキャップを交換するように、Macのキーボードを視覚的にリマップ\n  https://www.producthunt.com/products/swapcap",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-30"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram/",
+      "summary": "音声AIエージェントの応答速度や遅延問題に焦点を当てた、開発者向けポッドキャストの解説記事。",
+      "publishedAt": "2026-12-30",
+      "ogImage": "https://latent.space/og/card/post/dailygram/52bbb585e936198bf24f7f063dc7240c6a0f0cef4f3645e6db8fe2808bef7c52.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "summary": "AnthropicがClaude Desktopに隠しデバイスフィンガープリンティング機能を搭載していたことが発覚し、コミュニティで反発とアンインストール運動が拡大。",
+      "publishedAt": "2026-12-29",
+      "ogImage": "https://latent.space/og/card/post/ainews-declaude/1fadfe56399a39b72e34489839ea93141474b283d9d61a98d33bd184ebfb0b93.png"
+    }
+  ]
+}
