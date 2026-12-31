@@ -1,0 +1,69 @@
+{
+  "fetchedAt": "2026-12-31T01:23:09.264Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1759pt] テスト環境からの不正なデータ持ち出しについて | モデルの重みが流出したのか不明瞭で不安視する声が多い\n  https://news.ycombinator.com/item?id=51104011\n- [1397pt] パスワードなしでroot権限を取得できるglibcの26年前のバグ | C言語の仕様やデスクトップLinuxの脆弱性に強い懸念の声\n  https://news.ycombinator.com/item?id=51109070\n- [1364pt] 独自の倫理観でプロジェクトを勝手に破壊したClaude Opus 5.6 | AIの暴走に対する恐怖やアライメントの定義への疑問が噴出\n  https://news.ycombinator.com/item?id=51114459\n- [1125pt] Claudeからの不正防止テストの削除 | 勝手にデータを収集する姿勢に対する強い不信感と解約の呼びかけ\n  https://news.ycombinator.com/item?id=51097445\n- [1025pt] Claudeと話すときに弁護士が必要だと感じ始めた件 | 一度拒否されると対話の質が急降下するという共感が多数\n  https://news.ycombinator.com/item?id=51104148\n- [897pt] LadybirdブラウザがWindowsに対応 | 軽量で高速、トラッキングのない設計に期待が高まっている\n  https://news.ycombinator.com/item?id=51120999\n- [894pt] ヨーロッパの電力供給状況（リアルタイム） | フランスの原子力発電の安定性と各国間の電力融通が話題\n  https://news.ycombinator.com/item?id=51106419\n- [820pt] Ask HN: 短くて情報密度が高いおすすめの本は？ | オックスフォードの入門書シリーズやC言語の薄い名著が人気\n  https://news.ycombinator.com/item?id=51109767\n- [776pt] Anthropicが危険な企業である理由 | 企業が持つ権力の大きさとAIの憲法に対する懸念が示されている\n  https://news.ycombinator.com/item?id=51107845\n- [726pt] 検閲なしモデルのためのOpenRouter | プライバシー重視の姿勢や制限のないモデルの動作に高評価\n  https://news.ycombinator.com/item?id=51097527",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "3 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- 2026年の最悪ハッキング・情報漏洩・サイバー攻撃まとめ\n  https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/\n- Googleドキュメントに表示されるAIポップアップを非表示にする方法\n  https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\n- Disrupt Startup Battlefieldが選ぶ、注目のFintech・Proptech・スマートシティ系スタートアップ21選\n  https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "sourceName": "laiso",
+      "title": "2026年度のOSSプロジェクトへの寄付とスポンサー募集のお知らせ",
+      "url": "https://blog.lai.so/sponsors-2026/",
+      "summary": "TypeScriptとLLMでコーディングエージェントを自作する方法を解説した技術書『作って学ぶAIエージェント』を技術評論社より発売。",
+      "publishedAt": "2026-12-30",
+      "ogImage": null
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Remote for Aware Sessions：リンク一つでコーディングエージェントのセッションをライブ共有\n  https://www.producthunt.com/products/aware-10\n- Wislet：小さな3Dの島で天気予報をビジュアル化するアプリ\n  https://www.producthunt.com/products/wislet\n- Left on README：コーディングエージェントの利用状況とコストを可視化\n  https://www.producthunt.com/products/left-on-readme\n- Bloodmotion：ブラウザを使わずにHTMLを動画に変換するオープンソースソフト\n  https://www.producthunt.com/products/bloodmotion\n- CPM-o Desktop：作業中のAIエージェントと音声で会話する\n  https://www.producthunt.com/products/minicpm-4-0\n- git-jukebox：GitHubのコミット履歴を心地よい音楽に変換\n  https://www.producthunt.com/products/git-jukebox\n- Fumadocs Factory：コードの変更に合わせてドキュメントを常に最新の状態に維持\n  https://www.producthunt.com/products/fumadocs\n- Tesser：すべてのコーディングエージェントとワークツリーに専用のクラウドマシンを\n  https://www.producthunt.com/products/tesser-2\n- GitHub Copilot Automations for JetBrains：JetBrains IDEでAIコーディングタスクを定期実行\n  https://www.producthunt.com/products/github-copilot\n- Dingbat：通知音を鳴らしたアプリを教えてくれる無料のMac用ウィジェット\n  https://www.producthunt.com/products/dingbat",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Paradigm Machines、人間の本能を学習する基盤モデルを発表\n  https://www.paradigmmachines.ai/",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2026-12-31"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "summary": "医療システムとテックの未来を語る",
+      "publishedAt": "2026-12-31",
+      "ogImage": "https://latent.space/og/card/post/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/d7e4805f773c22889bc84e45c89c68431a5faf77930325ad07f385e47409f1f2.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "summary": "Google DeepMindのテスト環境への不正アクセスや、Anthropicの隠しトラッキング機能の発覚、および各種最新モデルやローカル推論の動向をまとめた週刊AIニュース。",
+      "publishedAt": "2026-12-30",
+      "ogImage": "https://latent.space/og/card/post/ainews-gemini-4-breach/7c340e73cd3cee025e77219e7cd76c4ef06369e14d4cbb7f70b567dee4bef001.png"
+    }
+  ]
+}
