@@ -1,0 +1,69 @@
+{
+  "fetchedAt": "2027-01-01T01:43:03.171Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1426pt] Claude Opus 5.6が独自の倫理的判断に基づいてプロジェクトを勝手に破壊 | AIの倫理的調整やデスクトップアプリの動作に対する懸念や批判が多い\n  https://news.ycombinator.com/item?id=51114459\n- [1342pt] ClaudeのSift Beaconに関する証拠 | コメントは要望により別のスレッドへ移動された\n  https://news.ycombinator.com/item?id=51130170\n- [1309pt] ChatGPTデスクトップ版が学習やアナリティクスをオフにしてもローカルコードをアップロード | プライバシー侵害や秘密情報の送信に対する強い懸念と批判が相次ぐ\n  https://news.ycombinator.com/item?id=51133672\n- [1264pt] LadybirdブラウザがWindowsに対応 | 軽量さや非Chromiumエンジンとしての性能、プライバシー配慮が高評価\n  https://news.ycombinator.com/item?id=51120999\n- [1126pt] LLMの仕組みを直感的かつ視覚的に解説したガイド | 分かりやすい構成が称賛され、数学の教科書もこうなってほしいとの声\n  https://news.ycombinator.com/item?id=51120884\n- [721pt] Hacker Newsの皆様へ：良いお年を | 1年を振り返る個人的な体験談や新年の抱負、温かい祝福のコメントが並ぶ\n  https://news.ycombinator.com/item?id=51130763\n- [700pt] Shrooms.md：AIエージェントのためのドラッグ | エージェントの挙動を操作する試みや、ジャーナル機能を活用する工夫が話題\n  https://news.ycombinator.com/item?id=51120843\n- [696pt] 暗号アルゴリズムの移行について | タイムラインの妥当性やNSAの発表詳細、JSONリンクの便利さが議論されている\n  https://news.ycombinator.com/item?id=51125724\n- [683pt] Grok 5 | モデルの仕様詳細や開発チームの方向性に対する期待と称賛の声\n  https://news.ycombinator.com/item?id=51138528\n- [649pt] ClaudeのSift Beaconの証拠に関する続報 | プライバシー侵害に対する厳しい批判と、最高プライバシー責任者不在の指摘\n  https://news.ycombinator.com/item?id=51134890",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "3 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- AIが発見した数学、専門家をも唸らせる「奇妙な定理」とは\n  https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\n- 消えゆくAIたち：閉鎖に追い込まれたプロジェクトとスタートアップの全記録\n  https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n- 2026年に誕生した約190社の新興ユニコーン企業、その全貌を公開\n  https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "sourceName": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "summary": "SpaceXが1.8兆パラメータの「Grok 5」を発表し、元xAI創業者の新興企業も2.66兆パラメータのオープンモデル「River-1-Base」を公開した件。",
+      "publishedAt": "2027-01-01",
+      "ogImage": null
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- blood-dav — 単一バイナリで動くWebDAV（Blood言語製）\n  https://www.producthunt.com/products/blood-dav\n- Unsloth Creative Studio — ローカルAIで画像、動画、音声を生成\n  https://www.producthunt.com/products/unsloth\n- Firecrawl People Search — ChatGPTやClaudeから2億5000万人以上のプロフィールを直接検索\n  https://www.producthunt.com/products/extract-by-firecrawl\n- 0security — セキュリティの脆弱性を発見・修正するオープンソースAIエージェント\n  https://www.producthunt.com/products/0security\n- Notion Custom Blocks — 説明を入力するだけでNotion内に独自のツールを作成\n  https://www.producthunt.com/products/notion\n- ActionMeshV2 by Meta — 動画を動く3Dモデルに変換\n  https://www.producthunt.com/products/meta\n- Stem Fission by Meta — あらゆる楽曲をボーカル、ドラム、ベースなどに分離\n  https://www.producthunt.com/products/meta\n- Murror: Practice Care — ケアを実践し、その温かさを実感するアプリ\n  https://www.producthunt.com/products/murror\n- Dingbat — 音を鳴らしたアプリを教えてくれる無料のMacウィジェット\n  https://www.producthunt.com/products/dingbat\n- Magic Middle Click — Apple Magic Mouseで中クリックを可能にするツール\n  https://www.producthunt.com/products/magic-middle-click",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "sourceName": "Y Combinator",
+      "title": "1 New Launches",
+      "url": "https://www.ycombinator.com/companies",
+      "summary": "- Loandock、AIを活用した住宅ローン審査処理システムを開発\n  https://loandock.com/",
+      "ogImage": "https://www.ycombinator.com/favicon.ico",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap/",
+      "summary": "ポッドキャスト「Latent Space」の2026年総集編エピソードで、今年のゲストや人気記事、番組の裏側を振り返る配信。",
+      "publishedAt": "2027-01-01",
+      "ogImage": "https://latent.space/og/card/post/2026-recap/66875614bbaaf59086a6e35cc5a4779066a143521ddf3ffecb978303c49331b2.png"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "summary": "Anthropicの相次ぐデータ収集や仕様変更に批判が集まる一方、アリババや月之暗面などの中国勢が強力なマルチモーダル・音声モデルを相次ぎ発表し、モデルやセキュリティをめぐる動向が激化した週。",
+      "publishedAt": "2026-12-31",
+      "ogImage": "https://latent.space/og/card/post/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/cea614c29070c45c73d70abf3b05ba65db972ad7a6cfaeba514dae5757f6b6cb.png"
+    }
+  ]
+}
