@@ -1,0 +1,53 @@
+{
+  "fetchedAt": "2027-01-02T01:44:07.216Z",
+  "entries": [
+    {
+      "sourceName": "Hacker News",
+      "title": "Best Stories",
+      "url": "https://news.ycombinator.com/best",
+      "summary": "- [1481pt] ChatGPTデスクトップアプリ、学習と分析をオフにしてもローカルコードをアップロード | プライバシー懸念やコード流出に対する批判の声が多く上がっている\n  https://news.ycombinator.com/item?id=51133672\n- [1363pt] ClaudeのSiftビーコンに関する証拠\n  https://news.ycombinator.com/item?id=51130170\n- [1203pt] Grok 5 | トレーニング速度の速さやコストパフォーマンスの高さが高く評価されている\n  https://news.ycombinator.com/item?id=51138528\n- [1083pt] River-1-Base：2.66兆パラメータのオープンウェイトモデル | 中国からのアクセスの難しさや、大規模モデルへの驚きの声が寄せられている\n  https://news.ycombinator.com/item?id=51136885\n- [1032pt] The Last Shelf：Anna's Archiveを分散化するプロジェクト | カタログの不安定さや重複コンテンツへの言及、分散化の試みを歓迎する声\n  https://news.ycombinator.com/item?id=51137492\n- [972pt] Codexデスクトップ、分析無効でも生のGit差分を送信\n  https://news.ycombinator.com/item?id=51143884\n- [964pt] ClaudeのSiftビーコンに関する証拠（続報） | プライバシー侵害に対する怒りと、隠しトラッカーの存在への非難が相次ぐ\n  https://news.ycombinator.com/item?id=51134890\n- [891pt] Tell HN：Opus 5.5がライセンスのチェックを厳格に行っている件 | 拒否されたり勝手にリポジトリへ記録されたりする挙動に賛否両論の声\n  https://news.ycombinator.com/item?id=51139671\n- [882pt] localhostには自動サブドメインが存在する | ポート番号の共有によるCookieの問題やローカル開発での利便性について議論\n  https://news.ycombinator.com/item?id=51146184\n- [751pt] Tell HN：あけましておめでとうございます | 新年の抱負や個人の体験談、お祝いのメッセージが多数投稿されている\n  https://news.ycombinator.com/item?id=51130763",
+      "ogImage": "https://news.ycombinator.com/y18.svg",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "sourceName": "TechCrunch",
+      "title": "1 Articles",
+      "url": "https://techcrunch.com/",
+      "summary": "- SNSを続けるなら知っておきたい、タイムラインの主導権を取り戻す方法\n  https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "ogImage": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=128",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "sourceName": "Simon Willison",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "AIエージェントの進化により開発現場やセキュリティ、数学などの常識が激変した2026年のAI業界を振り返る総括記事。",
+      "publishedAt": "2027-01-02",
+      "ogImage": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
+    },
+    {
+      "sourceName": "Product Hunt",
+      "title": "Trending",
+      "url": "https://www.producthunt.com",
+      "summary": "- Metal — Macでコーディングエージェントを並列実行\n  https://www.producthunt.com/products/metal-3\n- Omi TeamUp — 独自のコンピュータを持つAIチームメイト\n  https://www.producthunt.com/products/omi-teamup\n- Graphify — チームとAIコーディングエージェントのための共有コンテキスト\n  https://www.producthunt.com/products/graphify-4\n- Spotyum — 動画内の料理を見つけて、名前の特定から注文・調理まで\n  https://www.producthunt.com/products/spotyum\n- StarVessel — 各モデルリクエストの内訳を表示するコーディングエージェント\n  https://www.producthunt.com/products/starvessel\n- Skope — AIエージェントにデザインのセンスを教える\n  https://www.producthunt.com/products/skope-4\n- Grumbo — エージェントの完了を監視し、強制的に仕事に戻すゴブリン\n  https://www.producthunt.com/products/grumbo\n- Xiaomi-Robotics-2 — 200以上の実世界ロボットタスクをこなす単一のAIモデル\n  https://www.producthunt.com/products/xiaomi\n- mindmirror — ノート内でエージェントが返答してくれるMac向けメモアプリ\n  https://www.producthunt.com/products/mindmirror-4\n- Lucebox — デスク下のボックスでコーディングエージェントを実行\n  https://www.producthunt.com/products/lucebox",
+      "ogImage": "https://ph-static.imgix.net/ph-logo-1.png",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "sourceName": "BRIDGE",
+      "title": "⚠ BRIDGE の取得に失敗しました",
+      "url": "https://thebridge.jp/category/news-and-column/feed",
+      "summary": "Jina returned no feed items for https://thebridge.jp/category/news-and-column/feed",
+      "ogImage": null,
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "sourceName": "Latent Space",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "summary": "xAIが独立ベンチマークで高い評価を得た最新モデル「Grok 5」の早期ベータ版を発表。",
+      "publishedAt": "2027-01-01",
+      "ogImage": "https://latent.space/og/card/post/ainews-grok-5/ea57a88135908474f4bcff972c14fd5c4bd18097638fd258511e5879a9f141bb.png"
+    }
+  ]
+}
